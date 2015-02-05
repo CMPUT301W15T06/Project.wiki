@@ -1,4 +1,4 @@
-Group Meeting 1
+# Group Meeting 1
 -all group members are here
 
 stand up meeting:
@@ -34,28 +34,23 @@ Joshua's advices:
 
 For part 2 (recommandations):
 - read part 2 as soon as possible
+- go to prof's office hour!!!
 - use correct format for every 
 - if the diagram is on paper, keep it neat
 - ui mock- take screen shot of the layout
        uml - use dia
        use cases: at less 1 per user story, ask the customer (ask specific detail and proper word meaning)
-       what app need to do, ask prof
+       what app need to do? Ask Abram Hindle.
        follow the correct softer engineering procedure
        more importantly: make plan, set up user case, draw uml, uml matches the story board
-       WRITE CODE LAST!!!!(20%)
-       USE TIME EFFICIENTLY!!!!!
-
-
-      Part 2 needs due:
-    - write test for each uses case, try to make like the final test code (won't comply at this time)
-    - class will write in part 3
-    - check user case diagram to match the test
-   - eclass: how to write apporiate test case 
-    - test make sure matches the basic flow.
-    - read user story (it is very abstract) 
-      on the other side, java is specific and datail
-      use case is in between 
-    - go to prof's office hour!!!
+       WRITE CODE LAST!!!!(20%) USE TIME EFFICIENTLY!!!!!
+- write test for each uses case, try to make like the final test code (won't comply at this time)
+- class will write in part 3
+- check user case diagram to match the test
+- eclass: how to write apporiate test case 
+- test make sure matches the basic flow.
+- user story is very abstract, however, java is specific and datail, use case is in between 
+    
    
       
  
