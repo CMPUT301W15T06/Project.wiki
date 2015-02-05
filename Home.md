@@ -47,6 +47,9 @@ For part 2 (recommandations):
 - test make sure matches the basic flow.
 - user story is very abstract, however, java is specific and datail, use case is in between 
 
+[Part 2 User Case Allocation for Group Member](https://github.com/CMPUT301W15T06/Project/blob/master/docs/task.txt)
+
+
 # Group Meeting 2
 stand up meeting:
 - what have we done so far?
