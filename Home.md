@@ -3,9 +3,9 @@
 
 stand up meeting:
 - what have we done so far
-  -Jingjiao Ni: do the part 1
-  -Tianqi Xiao: participating part 1
-  -Jiafeng Wu: finish part0+1
+  *Jingjiao Ni: do the part 1
+  *Tianqi Xiao: participating part 1
+  *Jiafeng Wu: finish part0+1
   -Xinyi Pan : finish part 0+1 
   -Xinyi Wu: finish part 0+1
   -Han Wang: finish part 0+1
