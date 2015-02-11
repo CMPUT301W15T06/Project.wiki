@@ -53,24 +53,32 @@ For part 2 (recommandations):
 # Group Meeting 2
 stand up meeting:
 - what have we done so far?
-  - Jingjiao Ni: 
-  - Tianqi Xiao: 
-  - Jiafeng Wu: 
-  - Xinyi Pan : 
-  - Xinyi Wu:
-  - Han Wang: 
+  - Jingjiao Ni: finish the story board for every user case, and main construct of function
+  - Tianqi Xiao: do use case Claim overall+listing, 
+  - Jiafeng Wu: do use case Expense Items / Receipts + Expense Claims / Statuses
+  - Xinyi Pan : do use case Expense Items / Overall + Expense Items / Listing and a few test cases
+  - Xinyi Wu: use case 3 &9, do a few test cases
+  - Han Wang: use case for approval, do a few test case
 - what are the plan for next?
-  - Jingjiao Ni: 
-  - Tianqi Xiao: 
-  - Jiafeng Wu: 
-  - Xinyi Pan : 
+  - Jingjiao Ni: prepae for part 3
+  - Tianqi Xiao: start to do the test case 
+  - Jiafeng Wu: write the test 
+  - Xinyi Pan : finish case t
   - Xinyi Wu: 
-  - Han Wang: 
+  - Han Wang: finish case Thursday then start UML
 - what block you now?
   - Jingjiao Ni: 
   - Tianqi Xiao: 
-  - Jiafeng Wu: 
+  - Jiafeng Wu: recipt, do we need to take a photo of the recipt
   - Xinyi Pan : 
   - Xinyi Wu: 
-  - Han Wang: 
-  
+  - Han Wang: function name problem 
+
+1.  add all documentation to wiki!
+2. due glossary friday!!!  (eg: explanation of claminant--definition of it, and find the source)
+3. due the release plan!!! (part 4)(eg:dates to start and end)  
+4. for the test cas add comment for each use case
+   add stuff to the user interface  (eg: testSortClaim: use findViewByid just like one we use in the lab)
+find the difference between use case 
+
+email Joshua the glossay plan before the due date
