@@ -62,3 +62,54 @@ US01.03.01
     1. If there is no claim, system return to add claim.
     2. If expense item has incomplete information, leave it as blanket and proceed.
 
+US01.04.01
+* Use Case Name: EditExpenseClaim
+* Participating actors: Claimant
+* Goal: Edit an expense claim while changes are allowed.
+* Trigger: Claimant long click one claim and click “Edit”. in the pop-out option dialog.
+* Precondition: At least one claim is present in the claim list. 
+* Postcondition: For success, the edited information saved and displayed.
+* Basic Flow:
+    1. System asks user to choose from “Claimant” or “Approver”.
+    2. User choose “Claimant”.
+    3. System listing the claims.
+    4. User long click on a desired claim. 
+    5. System display a option dialog.
+    6. Claimant click on “Edit”.
+    7. System display the editable detail of this expense item. 
+    8. User changes the detail information.
+    9. User click "Finish".
+* Exception:
+    1. If there is no claim, system return to add claim.
+
+US01.05.01
+* Use Case Name: DeleteExpenseClaim
+* Participating actors: Claimant
+* Goal: Delete an expense claim while changes are allowed.
+* Trigger: Claimant long click one claim and click “Delete” in the pop-out option dialog.
+* Precondition: At least one claim is present in the claim list. 
+* Postcondition: For success, item deleted.
+* Basic Flow:
+    1. System asks user to choose from “Claimant” or “Approver”.
+    2. User choose “Claimant”.
+    3. System listing the claims.
+    4. User long click on a desired claim. 
+    5. System display a option dialog.
+    6. Claimant click on “Delete”.
+* Exception:
+    1. If there is no claim in the list, system return to add claim.
+
+
+US02.01.01
+* Use Case Name: ExpenseClaimListing
+* Participating actors: Claimant
+* Goal: List all the expense claims, showing for each claim: the strating date of travel, the destination(s) of travel, the claim status, tags, and total currency amount. 
+* Trigger: Claimant long click one claim and choose “Item List” from pop out dialog.
+* Precondition: User choose "Claimant" at the beginnig.
+* Postcondition: For success, claim listing displayed.
+* Basic Flow:
+    1. System asks user to choose from “Claimant” or “Approver”.
+    2. User choose “Claimant”.
+    3. System listing all the claims with information.
+* Exception: 
+    1. If there is no claim in the list, system display a empty list.
