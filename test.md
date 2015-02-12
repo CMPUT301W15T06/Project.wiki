@@ -1,0 +1,1 @@
+![1](https://github.com/CMPUT301W15T06/Project/blob/master/docs/StoryBoard/ExpenseClaims_Approval.pdf)
