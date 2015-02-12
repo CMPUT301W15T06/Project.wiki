@@ -99,6 +99,21 @@ US01.05.01
 * Exception:
     1. If there is no claim in the list, system return to add claim.
 
+US01.06.01
+* Use Case Name: SaveInfo
+* Participating actors: Claimant
+* Goal: Save the information claimant entered
+* Trigger: claimant click "Finish" button after enter the information
+* Precondition: The information entered is not empty
+* Postcondition: For success, the information saved, which can be edit and retrieve in future
+* Basic Flow:
+    1. Claimant enters information.
+    2. Claimant click "Finish" button
+    3. System save the information
+    4. System shows the list of claimant with updated detail information.
+* Exception:
+    1. If user click "Cancel" instead of "Finish", the system return null.
+
 
 US02.01.01
 * Use Case Name: ExpenseClaimListing
