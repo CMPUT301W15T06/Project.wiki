@@ -40,4 +40,25 @@ US01.02.01
     10. Claimant enter the destination of travel under "destination".
     11. Claimant enter the reason of the destination under "reason".
     12. User click "Finish".
-* Exception: If there is no claim, system return to add claim.
+* Exception: 
+    1. If there is no claim, system return to add claim.
+
+US01.03.01
+* Use Case Name: ViewExpenseClaim
+* Participating actors: Claimant
+* Goal: View an expense claim and the details.
+* Trigger: Claimant long click one claim and select “Detail” in the pop-out option dialog.
+* Precondition: At least one claim is present in the claim list.
+* Postcondition： For success, expense claim detail displayed.
+* Basic Flow:
+    1. System asks user to choose from “Claimant” or “Approver”.
+    2. User choose “Claimant”.
+    3. System listing the claims.
+    4. User long click on a desired claim. 
+    5. System display a option dialog.
+    6. User choose "Detail".
+    7. System display the detail of the expense claim. 
+* Exception: 
+    1. If there is no claim, system return to add claim.
+    2. If expense item has incomplete information, leave it as blanket and proceed.
+
