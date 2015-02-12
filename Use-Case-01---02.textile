@@ -1,27 +1,21 @@
-US01.01.01:
-Use Case Name:
-RecordClaimantInfo
-Participating Actors:
-Claimant
-Goal:
-Start a new claim, record the name of the claimant, starting date of travel, and an ending date of travel.
-Trigger:
-Claimant click the option button, then click “Add a claim” button in the pop-out option dialog.
-Precondition:
-Enter valid Name and date.
-Postcondition:
-New expense claim is saved or canceled
-Basic Flow:
-System asks user to choose from “Claimant” or “Approver”.
-User choose “Claimant”.
-System listing the claims, with a option button.
-User click on the option button.
-System shows a dialog with a list of option.
-Claimant select “Add a new claim”.
-System shows the information form, with "Name". "starting date" and "ending date".
-Claimant enter his/her name under "Name".
-Claimant enter the starting date of the travel under "starting date".
-Claimant enter the ending date of the travel under "ending date".
-User click “Finish”.
-Exception:
-If claimant enter the wrong format of date, system display error message.
+* * * US01.01.01* * * 
+# Use Case Name: RecordClaimantInfo
+# Participating Actors: Claimant
+# Goal: Start a new claim, record the name of the claimant, starting date of travel, and an ending date of travel.
+# Trigger: Claimant click the option button, then click “Add a claim” button in the pop-out option dialog.
+# Precondition: Enter valid Name and date.
+# Postcondition: New expense claim is saved or canceled
+# Basic Flow:
+    1. System asks user to choose from “Claimant” or “Approver”.
+    2. User choose “Claimant”.
+    3. System listing the claims, with a option button.
+    4. User click on the option button.
+    5. System shows a dialog with a list of option.
+    6. Claimant select “Add a new claim”.
+    7. System shows the information form, with "Name". "starting date" and "ending date".
+    8. Claimant enter his/her name under "Name".
+    9. Claimant enter the starting date of the travel under "starting date".
+    10. Claimant enter the ending date of the travel under "ending date".
+    11. User click “Finish”.
+# Exception:
+    1. If claimant enter the wrong format of date, system display error message.
