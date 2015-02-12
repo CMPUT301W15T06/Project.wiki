@@ -10,6 +10,9 @@
 2. Claimant click “push online”
 Exception: if click "push online" and no internet, a dialog will appears to notify "no internet connect".
 
+TestCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
+
+
 
 `````__****US03.01.01****__`````
 * Use name case                  GiveClaimTags
@@ -28,6 +31,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     a.claimant click “ok” to confirm the action
     b.Or claimant click “cancel” to undo the action
 
+testCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
 
 
 ``````__**US03.02.01**__``````
@@ -48,7 +52,7 @@ c. if renaming a tag, after rename the tag, click “cancel” to undo the actio
     c. if renaming a tag, long click the tag you want to rename and click “rename”. Next,    type in the new name of the tag on the shown dialog. Click “ok” if confirming the action or click “cancel” to undo the action.
 Exception: if add same name of tag, a dialog will show up to notice that the same tagName has been added.
 
-
+TestCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagListTest.java
 
 
 
@@ -66,7 +70,7 @@ Exception: if add same name of tag, a dialog will show up to notice that the sam
 4. a. click “ok” to filter the expense claims by the selected tags
     b. click “cancel” to undo the action
 
-
+TestCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
 
 
 
