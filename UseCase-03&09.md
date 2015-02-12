@@ -1,10 +1,10 @@
 `````__**US09.01.01**__`````
-Use name case                    PushExpenseOnline
-Participating actor              Claimant
-Goal                             Edit claims and items offline and push info online while connected
-Tigger                           As claimant, click “push online” in menu list
-Precondition                     should be claimant and get connectivity
-Postcondition                    None(claims are pushed)
+* Use name case                    PushExpenseOnline
+* Participating actor              Claimant
+* Goal                             Edit claims and items offline and push info online while connected
+* Tigger                           As claimant, click “push online” in menu list
+* Precondition                     should be claimant and get connectivity
+* Postcondition                    None(claims are pushed)
 Basic Flow:
 1. Claimant click the menu (setting) list
 2. Claimant click “push online”
