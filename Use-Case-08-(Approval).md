@@ -1,4 +1,5 @@
 Use case: Approve (US08)
+Link of test case: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java
 
 ```__**US08.01.01**__```
 Use case name:              ViewExpenseClaimList
