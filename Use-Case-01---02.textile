@@ -1,4 +1,4 @@
-  * * * US01.01.01* * * 
+        US01.01.01
 # Use Case Name: RecordClaimantInfo
 # Participating Actors: Claimant
 # Goal: Start a new claim, record the name of the claimant, starting date of travel, and an ending date of travel.
