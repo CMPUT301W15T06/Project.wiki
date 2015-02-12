@@ -1,10 +1,10 @@
 Use case: Approve (US08)
 
 ```__**US08.01.01**__```
-* Use case name:              ViewExpenseClaimList
-* Participating actors:       Approver
-* Goal:                       View submitted claims and details
-* Trigger:                    User chooses “approver” option
+Use case name:              ViewExpenseClaimList
+Participating actors:       Approver
+Goal:                       View submitted claims and details
+Trigger:                    User chooses “approver” option
 Precondition:               User is an approver
 Postcondition:              System promotes claim list and part of details
 Basic Flow:
