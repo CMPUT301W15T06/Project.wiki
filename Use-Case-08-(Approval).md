@@ -64,7 +64,9 @@ Basic Flow:
 2. Approver long click one item which contains photo receipt
 3. System promotes a dialogue allowing approver to choose which action to execute
 4. Approver choose “Photo recipt”
-5. System promotes the photo recipt of this expense item
+5. System checks if there is a recipt
+  5.1. If there exists a recipt, system promotes recipt
+  5.2. If recipt does not exist, system promotes dialogue to warning user there is no recipt
 
 US08.06.01:
 Use case name:              AddExpenseClaimComment
