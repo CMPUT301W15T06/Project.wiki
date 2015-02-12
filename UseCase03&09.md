@@ -8,7 +8,7 @@
 * Basic Flow:
 1. Claimant click the menu (setting) list
 2. Claimant click “push online”
-
+Exception: if click "push online" and no internet, a dialog will appears to notify "no internet connect".
 
 
 `````__****US03.01.01****__`````
@@ -46,6 +46,8 @@ c. if renaming a tag, after rename the tag, click “cancel” to undo the actio
     a. if adding a new tag, type in the name of new tag and click “add”. To continue add a new tag, repeat the same action.
     b. if deleting a tag, long click the tag you want to delete and click ”delete”
     c. if renaming a tag, long click the tag you want to rename and click “rename”. Next,    type in the new name of the tag on the shown dialog. Click “ok” if confirming the action or click “cancel” to undo the action.
+Exception: if add same name of tag, a dialog will show up to notice that the same tagName has been added.
+
 
 
 
