@@ -9,5 +9,4 @@ Basic Flow:
 1. Claimant click the menu (setting) list
 2. Claimant click “push online”
 Exception: if click "push online" and no internet, a dialog will appears to notify "no internet connect".
-
-TestCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
