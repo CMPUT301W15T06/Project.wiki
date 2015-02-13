@@ -18,6 +18,10 @@
 
 [Use Case 09](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-09)
 
+# Glossary and Information Source
+
+[Glossary and Information Source](https://github.com/CMPUT301W15T06/Project/wiki/Glossary-and-Information-Source)
+
 # Group Meeting
 
 [Group Meeting 1](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-1)
