@@ -1,4 +1,7 @@
 # US03.01.01
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
+
 * Use name case                  GiveClaimTags
 * Participating actor            Claimant
 * Goal                           Give an expense claim one or more alphanumeric tags
@@ -15,7 +18,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     a.claimant click “ok” to confirm the action
     b.Or claimant click “cancel” to undo the action
 
-testCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
+
 
 # US03.02.01
 * Use name case                     ManageClaimTags
