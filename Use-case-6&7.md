@@ -1,5 +1,7 @@
 US 06.01.01
 
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
+
 Use Case Name:	Take picture of receipt
 
 Participating actors:	Claimant
@@ -57,6 +59,8 @@ Basic Flow:
 
 US 06.02.01
 
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
+
 Use Case Name:	View picture of expense item
 
 Participating actors:	Claimant
@@ -95,6 +99,8 @@ Basic Flow:
 
 
 US 06.03.01
+
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
 
 Use Case Name:	Delete picture of expense item
 
@@ -145,6 +151,8 @@ Basic Flow:
 
 US 06.04.01
 
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
+
 Use Case Name:	Picture size
 
 Participating actors:	Sysadmin
@@ -174,6 +182,8 @@ Basic Flow:
 
 US 07.01.01
 
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+
 Use Case Name:	Submit an expense claim for approval
 
 Participating actors:	Claimant
@@ -198,6 +208,10 @@ Basic Flow:
 
 
 US 07.02.01
+
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+
+
 Use Case Name:	Visual warning when submit a claim if there are missing value for expense item
 
 Participating actors:	Claimant
@@ -225,6 +239,9 @@ Basic Flow:
 
 US 07.03.01
 
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+
+
 Use Case Name:	Submit claim which status of returned
 
 Participating actors:	Claimant
@@ -250,6 +267,9 @@ Basic Flow:
 
 US 07.04.01
 
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+
+
 Use Case Name:	Submit claim which status of approved
 
 Participating actors:	Claimant
@@ -274,6 +294,9 @@ Basic Flow:
 
 
 US 07.05.01
+
+[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+
 
 Use Case Name:	See the name of the approver and any comment(s)
 
