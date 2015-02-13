@@ -18,6 +18,10 @@
 
 [Use Case 09](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-09)
 
+# User Interface, Mockups and Storyboard
+
+[User Interface, Mockups and Storyboard](https://github.com/CMPUT301W15T06/Project/wiki/User-Interface,-Mockups-and-Storyboard)
+
 # Glossary and Information Source
 
 [Glossary and Information Source](https://github.com/CMPUT301W15T06/Project/wiki/Glossary-and-Information-Source)
