@@ -15,7 +15,6 @@
 **Claim**: A list of travel expense item with travel destination, travel start date, travel end date, travel description and claim status.
 
 - [Example of Travel Expense Claim Form from Uvic](http://4163.cupe.ca/wp-content/uploads/2013/03/TER.pdf)
-
 - [Another example of travel claim from insurance company](https://www.brickstreet.com/CUSTOMERSERVICE/Claim%20Forms/BI-102.pdf)
 
 **Claimant**: a authorized user who is valid to make, edit, and summit a travel claim with detailed information about travel expense.
@@ -62,9 +61,14 @@
 
 
 #O
-**Offline**:
+**Offline**: a state of mobile phone disconnected to the internet.
 
-**Online**:
+- [Definition for online on wikipedia](http://en.wikipedia.org/wiki/Online_and_offline)
+
+**Online**: a state of mobile phone connect to the internet.
+
+- [Definition for offline one wikipedia](http://en.wikipedia.org/wiki/Online_and_offline)
+
 
 #R
 **Receipt**: A image that the size cannot bigger than 65536 bytes. (US06.04.01)
@@ -92,9 +96,15 @@
 
 - [Twitter example and how it works](http://techforluddites.com/the-twitter-hashtag-what-is-it-and-how-do-you-use-it/)
 
-**Test Case**:
+**Test Case**: a collection of tester to determine whether the application meets the user's requirement 
+
+- [definition of test case from wikipedia](http://en.wikipedia.org/wiki/Test_case)
+- [professional definition for test case](http://www.softwaretestinghelp.com/how-to-write-effective-test-cases-test-cases-procedures-and-definitions/)
 
 
 #U
 
-**Use case**:
+**Use case**: A written description to identify, clarify and analyse the application's requirements.
+
+- [software use case definition](http://searchsoftwarequality.techtarget.com/definition/use-case)
+- [use case definition from usability.gov](http://www.usability.gov/how-to-and-tools/methods/use-cases.html)
