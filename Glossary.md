@@ -9,3 +9,24 @@ Approver : a person who can approve claims submitted by claimants
 Claimant : a user who make, edit, and summit a travel claim with detailed information about travel expense.
 
 
+Approver
+
+
+Claim
+
+Item
+
+
+Status
+
+Tag
+
+Recipt
+
+
+Comment
+
+
+Amount
+
+Currency
