@@ -1,6 +1,6 @@
 # US 07.01.01
 
-[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 Use Case Name:	Submit an expense claim for approval
 
@@ -29,7 +29,7 @@ Basic Flow:
 
 # US 07.02.01
 
-[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 
 Use Case Name:	Visual warning when submit a claim if there are missing value for expense item
@@ -61,7 +61,7 @@ Basic Flow:
 
 # US 07.03.01
 
-[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 
 Use Case Name:	Submit claim which status of returned
@@ -91,7 +91,7 @@ Basic Flow:
 
 # US 07.04.01
 
-[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 
 Use Case Name:	Submit claim which status of approved
@@ -121,7 +121,7 @@ Basic Flow:
 
 # US 07.05.01
 
-[code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 
 Use Case Name:	See the name of the approver and any comment(s)
