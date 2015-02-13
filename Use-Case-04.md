@@ -1,5 +1,9 @@
 #US04.01.01
 
+[US 04.01.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
+
+
 Use Case Name:	Add Expense Item
 
 Participating Actors:	Claimant
@@ -42,10 +46,10 @@ Exception:
 
 10.  If claimant enter the amount is not number, system display error message.
 
-[US 04.01.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
-
 
 #US04.02.01
+
+[US 04.02.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
 Use Case Name	Expense Item Category
 
@@ -67,9 +71,10 @@ Basic Flow:
 
 3.	System present the category of this expense item.
 
-[US 04.02.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
 #US04.03.01
+
+[US 04.03.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
 Use Case Name:	Expense Item Currency
 
@@ -91,9 +96,12 @@ Basic Flow:
 
 3.	System present the unit of currency for this expense item.
 
-[US 04.03.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
 #US04.04.01
+
+[US 04.04.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
+
+
 Use Case Name:	Flag Incompleteness
 
 Participating actors:	Claimant
@@ -134,10 +142,11 @@ Exception:
 
 8.  If there is no expense item in the list, system return to add expense item.
 
-[US 04.04.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
-
 
 #US04.05.01
+
+[US 04.05.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
+
 
 Use Case Name:	 View Expense Item
 
@@ -181,10 +190,10 @@ Exception:
 
 11.  If expense item has incomplete information, leave it as blanket and proceed.
 
-[US 04.05.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
-
 
 #US04.06.01
+
+[US 04.06.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
 Use Case Name:	Edit Expense Item
 
@@ -234,9 +243,11 @@ Exception:
 
 13.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item is not editable”.
 
-[US 04.06.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
 #US04.07.01
+
+[US 04.07.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
 
 Use Case Name:	Delete Expense Item
 
@@ -284,10 +295,12 @@ Exception:
 
 12.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item cannot be deleted”.
 
-[US 04.07.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
-
 
 #US04.08.01
+
+
+[US 04.08.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
 Use Case Name:	Expense List Navigation
 
 Participating actors:	Claimant
@@ -321,8 +334,6 @@ Exception:
 4.	If there is no claim in the list, system return to add claim.
 
 7.   If there is no expense item in the list, then User Interface is blanket.
-
-[US 04.08.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
 
 
