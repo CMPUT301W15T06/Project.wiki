@@ -81,6 +81,8 @@
 
 **Sort**: Order the claim list by the start date from newest to oldest. (US08.02.01)
 
+- [Definition of sort from wikipedia](http://en.wikipedia.org/wiki/Sorting)
+
 #T
 **Tag**: A keyword or term assigned to the claim, it's similar with identifier.
 
