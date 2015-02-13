@@ -1,7 +1,7 @@
 Use case: Approve (US08)
 Link of test case: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java
 
-```__**US08.01.01**__```
+# US08.01.01
 Use case name:              ViewExpenseClaimList
 Participating actors:       Approver
 Goal:                       View submitted claims and details
@@ -13,7 +13,7 @@ Basic Flow:
 2. User choose “approver”
 3. System lists all submitted claims, including the name of claim, date destination, tags, total spends and approver name
 
-US08.02.01:
+# US08.02.01:
 Use case name:              ListClaimsByDate
 Participating actors:       None
 Goal:                       List of submitted claims is sorted by starting date
@@ -26,7 +26,7 @@ Basic Flow:
 3. System get start date and sorted by date, and sort the list, putting oldest claim on the top of the list, the most recent on the bottom
 
 
-US08.03.01:
+# US08.03.01:
 Use case name:              ViewSubmittedClaimDetials
 Participating actors:       Approver
 Goal:                       Get submitted claims’ details
@@ -41,7 +41,7 @@ Basic Flow:
 5. System promotes name, date range, and expense items of this expense claim.
 
 
-US08.04.01:
+# US08.04.01:
 Use case name:              ViewExpenseItemList
 Participating actors:       Approver
 Goal:                       View all expense items in one claim
@@ -56,7 +56,7 @@ Basic Flow:
 5. System promotes expense item list of this expense claim, including its name, date, category, description, price (amount and unit of currency) and whether a photographic receipt exists.
 
 
-US08.05.01:
+# US08.05.01:
 Use case name:              ViewPhotoReceipt
 Participating actors:       Approver
 Goal:                       View attached photographic receipt for expense item
@@ -73,7 +73,7 @@ Basic Flow:
   5.2. If recipt does not exist, system promotes dialogue to warning user there is no recipt
 
 
-US08.06.01:
+# US08.06.01:
 Use case name:              AddExpenseClaimComment
 Participating actors:       Approver
 Goal:                       Add comment for submitted expense claim to commit updates
@@ -94,7 +94,7 @@ Basic Flow:
     7.2.1. System returns to claim list view without saving comment
 
 
-US08.07.01:
+# US08.07.01:
 Use case name:              ReturnExpenseClaim
 Participating actors:       Approver
 Goal:                       Return a submitted expense claim to update claim, and ask approver to set name
@@ -115,7 +115,7 @@ Basic Flow:
     7.2.1. System returns to list view without saving or changing state
 
 
-US08.08.01:
+# US08.08.01:
 Use case name:              ApproveExpenseClaim
 Participating actors:       Approver
 Goal:                       Approve a submitted expense claim as a final version, and set approver’s name
@@ -136,7 +136,7 @@ Basic Flow:
     7.2.1. System returns to list view without saving or changing state
 
 
-US08.09.01:
+# US08.09.01:
 Use case name:            RefuseClaimantChanging
 Participating actors:     Claimant
 Goal:                     Refuse claimants' request of changing status
