@@ -13,6 +13,9 @@ Basic Flow:
 2. User choose “approver”
 3. System lists all submitted claims, including the name of claim, date destination, tags, total spends and approver name
 
+activityTest: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityTest.java
+
+
 US08.02.01:
 Use case name:              ListClaimsByDate
 Participating actors:       None
@@ -24,6 +27,7 @@ Basic Flow:
 1. System promote question to ask user to choose their roll
 2. User choose “approver”
 3. System get start date and sorted by date, and sort the list, putting oldest claim on the top of the list, the most recent on the bottom
+
 
 US08.03.01:
 Use case name:              ViewSubmittedClaimDetials
@@ -39,6 +43,9 @@ Basic Flow:
 4. Approver choose “details”
 5. System promotes name, date range, and expense items of this expense claim.
 
+ActivityTest: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimDetailListActivityTest.java
+
+
 US08.04.01:
 Use case name:              ViewExpenseItemList
 Participating actors:       Approver
@@ -52,6 +59,10 @@ Basic Flow:
 3. System promotes a dialogue asking approver to choose action
 4. Approver choose “Item List”
 5. System promotes expense item list of this expense claim, including its name, date, category, description, price (amount and unit of currency) and whether a photographic receipt exists.
+
+ActivityTest: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverItemListActivityTest.java
+
+
 
 US08.05.01:
 Use case name:              ViewPhotoReceipt
@@ -68,6 +79,9 @@ Basic Flow:
 5. System checks if there is a recipt
   5.1. If there exists a recipt, system promotes recipt
   5.2. If recipt does not exist, system promotes dialogue to warning user there is no recipt
+
+ActivityTest: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverReciptActivityTest.java
+
 
 US08.06.01:
 Use case name:              AddExpenseClaimComment
