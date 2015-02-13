@@ -21,6 +21,13 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 
 
 # US03.02.01
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagListTest.java)
+
+
+[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java)
+
+
 * Use name case                     ManageClaimTags
 * Participating actor               Claimant
 * Goal                              Mange the list of available tags (including add tags, rename tags and delete tags)
@@ -41,12 +48,11 @@ c. if renaming a tag, after rename the tag, click “cancel” to undo the actio
     c. if renaming a tag, long click the tag you want to rename and click “rename”. Next,    type in the new name of the tag on the shown dialog. Click “ok” if confirming the action or click “cancel” to undo the action.
 Exception: if add same name of tag, a dialog will show up to notice that the same tagName has been added.
 
-TestCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagListTest.java
-
-UI(add)test: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java
-
-
 # US03.03.01
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
+
+
 * Use name case                       FilterByTags
 * Participating actor                 Claimant
 * Goal                                To search(filter) the claims by tags ( show only the claims that satisfy at least one of the selected tags)
@@ -59,8 +65,6 @@ UI(add)test: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/c
 3. Select one or more tags 
 4. a. click “ok” to filter the expense claims by the selected tags
     b. click “cancel” to undo the action
-
-TestCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
 
 
 
