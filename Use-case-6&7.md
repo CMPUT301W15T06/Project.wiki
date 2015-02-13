@@ -57,6 +57,7 @@ Basic Flow:
 18.	Claimant choose save to save the picture into the expense item
 
 
+
 US 06.02.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
@@ -96,6 +97,7 @@ Basic Flow:
       9.1.  There is a picture of receipt already exist
 
       9.2   There is no picture
+
 
 
 US 06.03.01
@@ -149,6 +151,7 @@ Basic Flow:
 14.	Claimant choose yes to delete picture
 
 
+
 US 06.04.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
@@ -180,6 +183,7 @@ Basic Flow:
        3.1 if image size more than 65536 bytes, resize the image
 
 
+
 US 07.01.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
@@ -205,6 +209,7 @@ Basic Flow:
 3.	System prompt a dialog allowing claimant to choose which action to execute
 
 4.	Claimant choose submit
+
 
 
 US 07.02.01
@@ -237,6 +242,7 @@ Basic Flow:
 5.	System prompt a dialog shows that there is/are missing value for which expense item.
 
 
+
 US 07.03.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
@@ -265,6 +271,7 @@ Basic Flow:
 4.	Claimant choose submit
 
 
+
 US 07.04.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
@@ -291,6 +298,7 @@ Basic Flow:
 3.	System prompt a dialog allowing claimant to choose which action to execute
 
 4.	Claimant choose submit
+
 
 
 US 07.05.01
