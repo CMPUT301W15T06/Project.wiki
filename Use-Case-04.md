@@ -2,7 +2,7 @@
 
 [US 04.01.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
-
+[US 04.01.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddItemUITest.java)
 
 Use Case Name:	Add Expense Item
 
