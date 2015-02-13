@@ -88,10 +88,10 @@ Basic Flow:
 5. System promotes a dialogue allowing approver to input comment
 6. Approver enters comment
 7. Last chance for approver to choose to save comment or not
-7.1. Approver choose “Ok”
-7.1.1. System saves comment and returns to claim list view
-7.2. Approver choose “Cancel”
-7.2.1. System returns to claim list view without saving comment
+  7.1. Approver choose “Ok”
+    7.1.1. System saves comment and returns to claim list view
+  7.2. Approver choose “Cancel”
+    7.2.1. System returns to claim list view without saving comment
 
 
 US08.07.01:
@@ -109,10 +109,10 @@ Basic Flow:
 5. System promotes space for approver to set name
 6. Approver inputs name
 7. Last chance for approver to choose to return claim or not
-7.1. Approver clicks “Ok”
-7.1.1. System saves name, changes state to “returned” and returns to list view
-7.2. Approver clicks “Cancel”
-7.2.1. System returns to list view without saving or changing state
+  7.1. Approver clicks “Ok”
+    7.1.1. System saves name, changes state to “returned” and returns to list view
+  7.2. Approver clicks “Cancel”
+    7.2.1. System returns to list view without saving or changing state
 
 
 US08.08.01:
@@ -124,13 +124,30 @@ Precondition:               Approver knows which claim to approve
 Postcondition:              Claim is approved and no further change is allowed
 Basic Flow:
 1. System promotes list view of expense claims
-2. Approver long click one expense cliam
+2. Approver long clicks one expense cliam
 3. System promotes a list of actions
-4. Approver choose “Approve”
+4. Approver chooses “Approve”
 5. System promotes space for Approver setting name
 6. Approver inputs name
 7. Last chance for approver to choose to approve claim or not
-7.1. Approver choose “Ok”
-7.1.1. System saves name, changes state to “approved” and returns to list view
-7.2. Approver choose “Cancel”
-7.2.1. System returns to list view without saving or changing state
+  7.1. Approver chooses “Ok”
+    7.1.1. System saves name, changes state to “approved” and returns to list view
+  7.2. Approver chooses “Cancel”
+    7.2.1. System returns to list view without saving or changing state
+
+
+US08.09.01:
+Use case name:            RefuseClaimantChanging
+Participating actors:     Claimant
+Goal:                     Refuse claimants' request of changing status
+Trigger:                  Claiment long clicks claim and chooses 'return' or 'approve' option
+Precondition:             User is a claimant
+Postcondition:            Claim is not returned or approved
+Basic Flow:
+1. System promotes list view of expense claims
+2. Claimant long clicks one expense cliam
+3. System promotes a list of actions
+  4.1. Claimant chooses "Approve"
+  4.2. Claimant chooses "Return"
+5. System promotes warning to tell claimant request is refused
+6. System promotes list view without changing anything
