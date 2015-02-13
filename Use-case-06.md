@@ -1,4 +1,4 @@
-US 06.01.01
+# US 06.01.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
 
@@ -59,7 +59,7 @@ Basic Flow:
 --------------------------------------------------------------------------------------------------------------------
 
 
-US 06.02.01
+# US 06.02.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
 
@@ -102,7 +102,7 @@ Basic Flow:
 --------------------------------------------------------------------------------------------------------------------
 
 
-US 06.03.01
+# US 06.03.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
 
@@ -155,7 +155,7 @@ Basic Flow:
 --------------------------------------------------------------------------------------------------------------------
 
 
-US 06.04.01
+# US 06.04.01
 
 [code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
 
