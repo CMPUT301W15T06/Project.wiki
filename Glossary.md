@@ -22,6 +22,8 @@
 
 - [Claimant definition from University of Washiton](http://f2.washington.edu/fm/travel/glossary)
 
+**Claim List**: A list of travel expense claim with claimant's name, starting date, ending date, destination and reason of travel.
+
 **Category**: The type of expense item.
 
 - air fare
