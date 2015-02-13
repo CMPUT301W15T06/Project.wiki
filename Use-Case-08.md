@@ -1,7 +1,7 @@
-* Use case: Approve (US08)
-* Link of test case: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java
-
 # US08.01.01
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
 * Use case name:              ViewExpenseClaimList
 * Participating actors:       Approver
 * Goal:                       View submitted claims and details
@@ -14,6 +14,10 @@
 * 3. System lists all submitted claims, including the name of claim, date destination, tags, total spends and approver name
 
 # US08.02.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:              ListClaimsByDate
 * Participating actors:       None
 * Goal:                       List of submitted claims is sorted by starting date
@@ -27,6 +31,10 @@
 
 
 # US08.03.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:              ViewSubmittedClaimDetials
 * Participating actors:       Approver
 * Goal:                       Get submitted claims’ details
@@ -42,6 +50,10 @@
 
 
 # US08.04.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:              ViewExpenseItemList
 * Participating actors:       Approver
 * Goal:                       View all expense items in one claim
@@ -57,6 +69,10 @@
 
 
 # US08.05.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:              ViewPhotoReceipt
 * Participating actors:       Approver
 * Goal:                       View attached photographic receipt for expense item
@@ -74,6 +90,10 @@
 
 
 # US08.06.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:              AddExpenseClaimComment
 * Participating actors:       Approver
 * Goal:                       Add comment for submitted expense claim to commit updates
@@ -95,6 +115,10 @@
 
 
 # US08.07.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:              ReturnExpenseClaim
 * Participating actors:       Approver
 * Goal:                       Return a submitted expense claim to update claim, and ask approver to set name
@@ -116,6 +140,10 @@
 
 
 # US08.08.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:              ApproveExpenseClaim
 * Participating actors:       Approver
 * Goal:                       Approve a submitted expense claim as a final version, and set approver’s name
@@ -137,6 +165,10 @@
 
 
 # US08.09.01:
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/approval_test.java)
+
+
 * Use case name:            RefuseClaimantChanging
 * Participating actors:     Claimant
 * Goal:                     Refuse claimants' request of changing status
