@@ -1,6 +1,6 @@
 #US04.01.01
 
-Use Case Name:	AddExpenseItem
+Use Case Name:	Add Expense Item
 
 Participating Actors:	Claimant
 
@@ -45,7 +45,7 @@ Exception:
 
 #US04.02.01
 
-Use Case Name	ExpenseItemCategory
+Use Case Name	Expense Item Category
 
 Participating actors:	Claimant
 
@@ -67,7 +67,7 @@ Basic Flow:
 
 #US04.03.01
 
-Use Case Name:	ExpenseItemCurrency
+Use Case Name:	Expense Item Currency
 
 Participating actors:	Claimant
 
@@ -88,7 +88,7 @@ Basic Flow:
 3.	System present the unit of currency for this expense item.
 
 #US04.04.01
-Use Case Name:	FlagIncompleteness
+Use Case Name:	Flag Incompleteness
 
 Participating actors:	Claimant
 
@@ -131,7 +131,7 @@ Exception:
 
 #US04.05.01
 
-Use Case Name:	ViewExpenseItem
+Use Case Name:	 View Expense Item
 
 Participating actors:	Claimant
 
@@ -176,7 +176,7 @@ Exception:
 
 #US04.06.01
 
-Use Case Name:	EditExpenseItem
+Use Case Name:	Edit Expense Item
 
 Participating actors:	Claimant
 
@@ -227,7 +227,7 @@ Exception:
 
 #US04.07.01
 
-Use Case Name:	DeleteExpenseItem
+Use Case Name:	Delete Expense Item
 
 Participating actors:	Claimant
 
@@ -276,7 +276,7 @@ Exception:
 
 #US05.01.01
 
-Use Case Name:	ExpenseItemList
+Use Case Name:	Expense Item List
 
 Participating actors:	Claimant
 
@@ -307,5 +307,41 @@ Basic Flow:
 Exception: 
 
 4.   If there is no claim in the list, system return to add claim.
+
+7.   If there is no expense item in the list, then User interface is blanket.
+
+
+#US04.08.01
+Use Case Name:	Expense List Navigation
+
+Participating actors:	Claimant
+
+Goal:	an expense item to have minimal navigation steps in the user interface
+
+Trigger:	Use choose “claimant” from main page, then long click one of claims and select “Item list”
+
+Precondition:	There must have claim, and the procedure before item list as simple as possible.
+
+Postcondition:	On success, user could go into Item list with 3 simple clicks.
+
+Basic Flow:
+
+1.	System prompts user to choose from “Claimant” or “Approver”.
+
+2.	User choose “Claimant”.
+
+3.	System listing the claim, prompting for a selection.
+
+4.	Claimant browse and select a claim.
+
+5.	System prompt dialog with a list of option.
+
+6.	Claimant select “Item List”.
+
+7.	System presents Item list.
+
+Exception: 
+
+4.	If there is no claim in the list, system return to add claim.
 
 7.   If there is no expense item in the list, then UI is blanket.
