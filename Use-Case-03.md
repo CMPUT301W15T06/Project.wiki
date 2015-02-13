@@ -1,4 +1,4 @@
-`````__****US03.01.01****__`````
+# US03.01.01
 * Use name case                  GiveClaimTags
 * Participating actor            Claimant
 * Goal                           Give an expense claim one or more alphanumeric tags
@@ -17,7 +17,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 
 testCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
 
-``````__**US03.02.01**__``````
+# US03.02.01
 * Use name case                     ManageClaimTags
 * Participating actor               Claimant
 * Goal                              Mange the list of available tags (including add tags, rename tags and delete tags)
@@ -43,7 +43,7 @@ TestCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/u
 UI(add)test: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java
 
 
-``````__****US03.03.01****__``````
+# US03.03.01
 * Use name case                       FilterByTags
 * Participating actor                 Claimant
 * Goal                                To search(filter) the claims by tags ( show only the claims that satisfy at least one of the selected tags)
