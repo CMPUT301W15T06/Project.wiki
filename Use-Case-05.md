@@ -1,5 +1,11 @@
 #US05.01.01
 
+[US 05.01.01 Test Case (1)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
+
+[US 05.01.01 Test Case (2)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
+
+
 Use Case Name:	Expense Item List
 
 Participating actors:	Claimant
@@ -33,9 +39,5 @@ Exception:
 4.   If there is no claim in the list, system return to add claim.
 
 7.   If there is no expense item in the list, then User interface is blanket.
-
-[US 05.01.01 Test Case (1)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
-
-[US 05.01.01 Test Case (2)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
 
