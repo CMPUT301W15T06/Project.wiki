@@ -274,6 +274,42 @@ Exception:
 12.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item cannot be deleted”.
 
 
+#US04.08.01
+Use Case Name:	Expense List Navigation
+
+Participating actors:	Claimant
+
+Goal:	an expense item to have minimal navigation steps in the user interface
+
+Trigger:	Use choose “claimant” from main page, then long click one of claims and select “Item list”
+
+Precondition:	There must have claim, and the procedure before item list as simple as possible.
+
+Postcondition:	On success, user could go into Item list with 3 simple clicks.
+
+Basic Flow:
+
+1.	System prompts user to choose from “Claimant” or “Approver”.
+
+2.	User choose “Claimant”.
+
+3.	System listing the claim, prompting for a selection.
+
+4.	Claimant browse and select a claim.
+
+5.	System prompt dialog with a list of option.
+
+6.	Claimant select “Item List”.
+
+7.	System presents Item list.
+
+Exception: 
+
+4.	If there is no claim in the list, system return to add claim.
+
+7.   If there is no expense item in the list, then User Interface is blanket.
+
+
 #US05.01.01
 
 Use Case Name:	Expense Item List
@@ -311,37 +347,4 @@ Exception:
 7.   If there is no expense item in the list, then User interface is blanket.
 
 
-#US04.08.01
-Use Case Name:	Expense List Navigation
 
-Participating actors:	Claimant
-
-Goal:	an expense item to have minimal navigation steps in the user interface
-
-Trigger:	Use choose “claimant” from main page, then long click one of claims and select “Item list”
-
-Precondition:	There must have claim, and the procedure before item list as simple as possible.
-
-Postcondition:	On success, user could go into Item list with 3 simple clicks.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4.	Claimant browse and select a claim.
-
-5.	System prompt dialog with a list of option.
-
-6.	Claimant select “Item List”.
-
-7.	System presents Item list.
-
-Exception: 
-
-4.	If there is no claim in the list, system return to add claim.
-
-7.   If there is no expense item in the list, then UI is blanket.
