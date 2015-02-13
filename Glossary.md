@@ -64,6 +64,8 @@
 #O
 **Offline**:
 
+**Online**:
+
 #R
 **Receipt**: A image that the size cannot bigger than 65536 bytes. (US06.04.01)
 
