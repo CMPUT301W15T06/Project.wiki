@@ -30,3 +30,7 @@ Comment
 Amount
 
 Currency
+
+use case
+
+test case
