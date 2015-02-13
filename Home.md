@@ -22,6 +22,10 @@
 
 [User Interface, Mockups and Storyboard](https://github.com/CMPUT301W15T06/Project/wiki/User-Interface,-Mockups-and-Storyboard)
 
+# Release Plan
+
+[Release Plan](https://github.com/CMPUT301W15T06/Project/wiki/Release-Plan)
+
 # Glossary and Information Source
 
 [Glossary and Information Source](https://github.com/CMPUT301W15T06/Project/wiki/Glossary-and-Information-Source)
