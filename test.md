@@ -1,1 +1,0 @@
-![1](https://github.com/CMPUT301W15T06/Project/blob/master/docs/StoryBoard/ExpenseItems_Receipts%2BExpenseClaims_Statuses%2BExpenseClaims_Offline.png)
