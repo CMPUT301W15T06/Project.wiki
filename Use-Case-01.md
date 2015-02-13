@@ -1,4 +1,4 @@
-US01.01.01
+# US01.01.01
 * Use Case Name: RecordClaimantInfo
 * Participating Actors: Claimant
 * Goal: Start a new claim, record the name of the claimant, starting date of travel, and an ending date of travel.
@@ -20,7 +20,7 @@ US01.01.01
 * Exception:
     1. If claimant enter the wrong format of date, system display error message.
 
-US01.02.01
+# US01.02.01
 * Use Case Name: AddDestinationReason
 * Participating actors: Claimant
 * Goal: Add destinations of travel and an associated reason for travel to each destination.
@@ -43,7 +43,7 @@ US01.02.01
 * Exception: 
     1. If there is no claim, system return to add claim.
 
-US01.03.01
+# US01.03.01
 * Use Case Name: ViewExpenseClaim
 * Participating actors: Claimant
 * Goal: View an expense claim and the details.
@@ -62,7 +62,7 @@ US01.03.01
     1. If there is no claim, system return to add claim.
     2. If expense item has incomplete information, leave it as blanket and proceed.
 
-US01.04.01
+# US01.04.01
 * Use Case Name: EditExpenseClaim
 * Participating actors: Claimant
 * Goal: Edit an expense claim while changes are allowed.
@@ -82,7 +82,7 @@ US01.04.01
 * Exception:
     1. If there is no claim, system return to add claim.
 
-US01.05.01
+# US01.05.01
 * Use Case Name: DeleteExpenseClaim
 * Participating actors: Claimant
 * Goal: Delete an expense claim while changes are allowed.
@@ -99,7 +99,7 @@ US01.05.01
 * Exception:
     1. If there is no claim in the list, system return to add claim.
 
-US01.06.01
+# US01.06.01
 * Use Case Name: SaveInfo
 * Participating actors: Claimant
 * Goal: Save the information claimant entered
@@ -113,4 +113,3 @@ US01.06.01
     4. System shows the list of claimant with updated detail information.
 * Exception:
     1. If user click "Cancel" instead of "Finish", the system return null.
-
