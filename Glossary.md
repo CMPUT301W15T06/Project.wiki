@@ -1,36 +1,94 @@
 #A
-App： The project name of our travel expense tracker application.
+**App**: The project name of our travel expense tracker application.
 
-AppTest: The project test for this android application.
+**AppTest**: The project test for this android application.
 
-Approver : a person who can approve claims submitted by claimants
+**Approver** : A person who can approve claims which submitted by claimants. This person has right to approve or return(reject) the claims with comments.
+
+**Amount**: The total expense of one claim.
+
+**Approval**: 
+
+- [Some conditions of approval in Queens University](http://www.queensu.ca/financialservices/procedures/travelandrelatedexpenses/travelclaimchecklist/Travel_Claim_Checklist-Claimants_APR_2014.pdf)
 
 #C
-Claimant : a user who make, edit, and summit a travel claim with detailed information about travel expense.
+**Claim**: A list of travel expense item with travel destination, travel start date, travel end date, travel description and claim status.
+
+- [Example of Travel Expense Claim Form from Uvic](http://4163.cupe.ca/wp-content/uploads/2013/03/TER.pdf)
+
+- [Another example of travel claim from insurance company](https://www.brickstreet.com/CUSTOMERSERVICE/Claim%20Forms/BI-102.pdf)
+
+**Claimant**: a authorized user who is valid to make, edit, and summit a travel claim with detailed information about travel expense.
+
+- [Claimant definition from University of Washiton](http://f2.washington.edu/fm/travel/glossary)
+
+**Category**: The type of expense item.
+
+- air fare
+- ground transport
+- vehicle rental
+- fuel
+- parking
+- registration
+- accommodation
+- meal
+- supplies
+
+**Comment**: The message write by approver that shows claimants processing information and the reason for approved or returned.
+
+**Currency**: A monetary unit to pay the expense. Majority country has their own type of currency.
+
+- CAD
+- USD
+- EUR
+- GBP
+- CHF
+- JPY
+- CNY
 
 
-Approver
+- [Definition for currency from wikipedia](http://en.wikipedia.org/wiki/Currency)
 
 
-Claim
+**Connectivity**:
 
-Item
+#E/I
+**Expense**/**Item**: A single transaction that inside one of the claim. It has an expense name, expense date, expense amount, expense currency and expense description.
 
-
-Status
-
-Tag
-
-Recipt
+- [Example of travel expense ](http://www.cra-arc.gc.ca/tx/ndvdls/tpcs/ncm-tx/rtrn/cmpltng/ddctns/lns300-350/330/llwbltrvl-eng.html)
 
 
-Comment
+
+#O
+**Offline**:
+
+#R
+**Receipt**: A image that the size cannot bigger than 65536 bytes. (US06.04.01)
+
+- [Conditions of receipt in Queens University](http://www.queensu.ca/financialservices/procedures/travelandrelatedexpenses/travelclaimchecklist/Travel_Claim_Checklist-Claimants_APR_2014.pdf)
+
+#S
+**Status**: The processing stage of the claim.
+
+- ___In progress___: This is the stage when the claimant creates the claim and its' data, but not submit the claim. At this time, the claim could be edit by claimant.
+- ___Submitted___: This is the stage when the claimant hand in the claim to the approver, and it cannot be edit at this time. Claimant just has the authority to view the detail information at this time.
+- ___Returned___: This is the stage when the claimant reject the claim, and return it to the claimant with comments. Claimant could edit the claim and submit it again.
+- ___Approved___: This is the stage when the claim has been approved. Hence, the claim cannot be changed from this time.
+
+**Sysadmin**: The person who is responsible for this application's operations. (US06.04.01)
+
+- [Definition of sysadmin from wikipedia](http://en.wikipedia.org/wiki/System_administrator)
+
+**sort**: Order the claim list by the start date from newest to oldest. (US0.0.0)
+
+#T
+**Tag**: A keyword or term assigned to the claim, it's similar with identifier.
+
+- [Twitter example and how it works](http://techforluddites.com/the-twitter-hashtag-what-is-it-and-how-do-you-use-it/)
+
+**Test Case**:
 
 
-Amount
+#U
 
-Currency
-
-use case
-
-test case
+**Use case**:
