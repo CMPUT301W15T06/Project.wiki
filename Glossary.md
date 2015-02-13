@@ -7,7 +7,7 @@
 
 **Amount**: The total expense of one claim.
 
-**Approval**: 
+**Approval**: An action of application which allows approver to read and approve one or more submitted claims, with recording name of approver and reason of changing.
 
 - [Some conditions of approval in Queens University](http://www.queensu.ca/financialservices/procedures/travelandrelatedexpenses/travelclaimchecklist/Travel_Claim_Checklist-Claimants_APR_2014.pdf)
 
