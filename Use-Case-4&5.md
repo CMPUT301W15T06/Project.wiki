@@ -281,7 +281,7 @@ Participating actors:	Claimant
 
 Goal:	an expense item to have minimal navigation steps in the user interface
 
-Trigger:	Use choose “claimant” from main page, then long click one of claims and select “Item list”
+Trigger:	User choose “claimant” from main page, then long click one of claims and select “Item list”
 
 Precondition:	There must have claim, and the procedure before item list as simple as possible.
 
