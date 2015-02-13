@@ -42,6 +42,8 @@ Exception:
 
 10.  If claimant enter the amount is not number, system display error message.
 
+[US 04.01.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
 
 #US04.02.01
 
@@ -65,6 +67,8 @@ Basic Flow:
 
 3.	System present the category of this expense item.
 
+[US 04.02.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
+
 #US04.03.01
 
 Use Case Name:	Expense Item Currency
@@ -86,6 +90,8 @@ Basic Flow:
 2.	Claimant choose one of currency from unit of currency spinner (CAD, USD, EUR, GBP, CHF, JPY, or CNY.).
 
 3.	System present the unit of currency for this expense item.
+
+[US 04.03.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
 #US04.04.01
 Use Case Name:	Flag Incompleteness
