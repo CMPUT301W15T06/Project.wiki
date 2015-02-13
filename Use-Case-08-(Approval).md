@@ -13,7 +13,7 @@ Basic Flow:
 2. User choose “approver”
 3. System lists all submitted claims, including the name of claim, date destination, tags, total spends and approver name
 
-activityTest: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityTest.java
+ActivityTest: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityTest.java
 
 
 US08.02.01:
