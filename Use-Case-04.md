@@ -134,6 +134,8 @@ Exception:
 
 8.  If there is no expense item in the list, system return to add expense item.
 
+[US 04.04.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
+
 
 #US04.05.01
 
@@ -178,6 +180,8 @@ Exception:
 4.	If there is no claim, system return to add claim.
 
 11.  If expense item has incomplete information, leave it as blanket and proceed.
+
+[US 04.05.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
 
 #US04.06.01
@@ -230,6 +234,7 @@ Exception:
 
 13.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item is not editable”.
 
+[US 04.06.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
 #US04.07.01
 
@@ -279,6 +284,8 @@ Exception:
 
 12.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item cannot be deleted”.
 
+[US 04.07.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
 
 #US04.08.01
 Use Case Name:	Expense List Navigation
@@ -314,4 +321,8 @@ Exception:
 4.	If there is no claim in the list, system return to add claim.
 
 7.   If there is no expense item in the list, then User Interface is blanket.
+
+[US 04.08.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
+
 
