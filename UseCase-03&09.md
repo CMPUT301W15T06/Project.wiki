@@ -32,8 +32,6 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 
 testCode: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java
 
-TagActivityTest: https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityTest.java
-
 ``````__**US03.02.01**__``````
 * Use name case                     ManageClaimTags
 * Participating actor               Claimant
