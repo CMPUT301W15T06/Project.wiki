@@ -1,4 +1,7 @@
 # US02.01.01
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimListTest.java)
+
 * Use Case Name: ExpenseClaimListing
 * Participating actors: Claimant
 * Goal: List all the expense claims, showing for each claim: the strating date of travel, the destination(s) of travel, the claim status, tags, and total currency amount. 
@@ -13,6 +16,10 @@
     1. If there is no claim in the list, system display a empty list.
 
 # US02.02.01
+
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimListTest.java)
+
+
 * Use Case Name: OrderedClaimListing
 * Participating actors: Claimant
 * Goal: List all the expense claims in order (most recent travel at the top), showing for each claim: the strating date of travel, the destination(s) of travel, the claim status, tags, and total currency amount. 
