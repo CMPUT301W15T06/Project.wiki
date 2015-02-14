@@ -165,8 +165,6 @@ Basic Flow:
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
 
-[UI TEST CODE](https://github.com/CMPUT301W15T06/Project/commit/1396f85eace167a85e5f3f728802c3ea184e8e7c)
-
 
 Use Case Name:	Picture size
 
