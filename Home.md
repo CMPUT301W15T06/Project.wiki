@@ -10,7 +10,7 @@
 
 - [Use Case 05](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-05)
 
-[Use Case 06](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-06)
+- [Use Case 06](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-06)
 
 - [Use Case 07](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-07)
 
