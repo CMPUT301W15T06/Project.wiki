@@ -28,7 +28,7 @@ stand up meeting:
 - your user story need in every requirment, UML, ui mockup, glossary
 - best plan: do early as much as you could to achieve A
 
-For part 2 (recommandations):
+**For part 2 (recommandations)**:
 - read part 2 as soon as possible
 - go to prof's office hour!!!
 - use correct format for every 
