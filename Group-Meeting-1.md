@@ -2,24 +2,24 @@
 -all group members are here
 
 stand up meeting:
-- what have we done so far?
+- **what have we done so far?**
   - Jingjiao Ni: do the part 1
   - Tianqi Xiao: finish part 0 and participating part 1
   - Jiafeng Wu: finish part0+1
   - Xinyi Pan : finish part 0+1 
   - Xinyi Wu: finish part 0+1
   - Han Wang: finish part 0+1
-- what are the plan for next?
+- **what are the plan for next?**
   - Jingjiao Ni: do the part 2
   - Tianqi Xiao: start the part 2 with everybody
   - Jiafeng Wu: finish part 2 before next meeting
   - Xinyi Pan : do the part 2 this weekend
   - Xinyi Wu: do part 2 
   - Han Wang: finish part 2 early
-- what block you now?
+- **what block you now?**
   - nothing for everybody so far
 
-Joshua's advices:
+**Joshua's advices:**
 - has to start the project early, there are a lot stuff to do
 - it is not like exam and we could email joshua to ask question or on the meeting
 - in addition, everythiing will post on eclass (read description multiple times)
