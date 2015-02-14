@@ -2,6 +2,8 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
+ClaimOverall(MainActivity)[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/MainActivityUITest.java)
+
 * Use Case Name: RecordClaimantInfo
 * Participating Actors: Claimant
 * Goal: Start a new claim, record the name of the claimant, starting date of travel, and an ending date of travel.
