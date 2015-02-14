@@ -1,37 +1,37 @@
 # Use Case
 
-[Use Case 01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01)
+- [Use Case 01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01)
 
-[Use Case 02](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-02)
+- [Use Case 02](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-02)
 
-[Use Case 03](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-03)
+- [Use Case 03](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-03)
 
-[Use Case 04](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04)
+- [Use Case 04](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04)
 
-[Use Case 05](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-05)
+- [Use Case 05](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-05)
 
 [Use Case 06](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-06)
 
-[Use Case 07](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-07)
+- [Use Case 07](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-07)
 
-[Use Case 08](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-08)
+- [Use Case 08](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-08)
 
-[Use Case 09](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-09)
+- [Use Case 09](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-09)
 
 # User Interface, Mockups and Storyboard
 
-[User Interface, Mockups and Storyboard](https://github.com/CMPUT301W15T06/Project/wiki/User-Interface,-Mockups-and-Storyboard)
+- [User Interface, Mockups and Storyboard](https://github.com/CMPUT301W15T06/Project/wiki/User-Interface,-Mockups-and-Storyboard)
 
 # Release Plan
 
-[Release Plan](https://github.com/CMPUT301W15T06/Project/wiki/Release-Plan)
+- [Release Plan](https://github.com/CMPUT301W15T06/Project/wiki/Release-Plan)
 
 # Glossary and Information Source
 
-[Glossary and Information Source](https://github.com/CMPUT301W15T06/Project/wiki/Glossary-and-Information-Source)
+- [Glossary and Information Source](https://github.com/CMPUT301W15T06/Project/wiki/Glossary-and-Information-Source)
 
 # Group Meeting
 
-[Group Meeting 1](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-1)
+- [Group Meeting 1](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-1)
 
-[Group Meeting 2](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-2)
+- [Group Meeting 2](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-2)
