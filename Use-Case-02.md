@@ -2,7 +2,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimListTest.java)
 
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityTest.java)
+[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityUITest.java)
 
 * Use Case Name: ExpenseClaimListing
 * Participating actors: Claimant
