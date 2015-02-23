@@ -2,6 +2,8 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
 
+[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java)
+
 * Use name case                  GiveClaimTags
 * Participating actor            Claimant
 * Goal                           Give an expense claim one or more alphanumeric tags
@@ -51,6 +53,8 @@ Exception: if add same name of tag, a dialog will show up to notice that the sam
 # US03.03.01
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
+
+[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java)
 
 
 * Use name case                       FilterByTags
