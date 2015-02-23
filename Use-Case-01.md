@@ -4,7 +4,7 @@
 
 [UI Test Code 1](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/MainActivityUITest.java) ClaimOverall(MainActivity)
 
-[UI Test Code 2](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java)
+[UI Test Code 2](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java) (ClaimantAddClaimActivity)
 
 * Use Case Name: RecordClaimantInfo
 * Participating Actors: Claimant
