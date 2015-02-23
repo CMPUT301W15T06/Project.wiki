@@ -4,6 +4,8 @@
 
 [US 05.01.01 Test Case (2)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
+[US05.01.01 UI test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+
 
 
 Use Case Name:	Expense Item List
