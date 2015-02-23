@@ -2,6 +2,8 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
 
+[UI Test Code] (https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantClaimListActivityUITest.java)
+
 * Use name case                    PushExpenseOnline
 * Participating actor              Claimant
 * Goal                             Edit claims and items offline and push info online while connected
