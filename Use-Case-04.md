@@ -313,7 +313,7 @@ Exception:
 #US04.08.01
 
 
-[US 04.08.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+[US 04.08.01 Test Case and UI test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
 Use Case Name:	Expense List Navigation
 
