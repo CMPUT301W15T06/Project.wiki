@@ -2,7 +2,9 @@
 
 [US 04.01.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
-[US 04.01.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddItemUITest.java)
+[US 04.01.01 User Interface Test (1)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddItemUITest.java)
+
+[US 04.01.01 User Interface Test (2)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
 
 Use Case Name:	Add Expense Item
 
@@ -51,6 +53,8 @@ Exception:
 
 [US 04.02.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
+[US 04.02.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+
 Use Case Name	Expense Item Category
 
 Participating actors:	Claimant
@@ -76,6 +80,8 @@ Basic Flow:
 
 [US 04.03.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
+[US 04.03.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+
 Use Case Name:	Expense Item Currency
 
 Participating actors:	Claimant
@@ -100,6 +106,8 @@ Basic Flow:
 #US04.04.01
 
 [US 04.04.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
+
+[US 04.04.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
 
 
 Use Case Name:	Flag Incompleteness
@@ -146,6 +154,8 @@ Exception:
 #US04.05.01
 
 [US 04.05.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
+
+[US 04.05.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
 
 
 Use Case Name:	 View Expense Item
@@ -194,6 +204,8 @@ Exception:
 #US04.06.01
 
 [US 04.06.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
+[US 04.06.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
 
 Use Case Name:	Edit Expense Item
 
@@ -247,6 +259,8 @@ Exception:
 #US04.07.01
 
 [US 04.07.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+
+[US 04.07.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
 
 
 Use Case Name:	Delete Expense Item
@@ -334,6 +348,5 @@ Exception:
 4.	If there is no claim in the list, system return to add claim.
 
 7.   If there is no expense item in the list, then User Interface is blanket.
-
 
 
