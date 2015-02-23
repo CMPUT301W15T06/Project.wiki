@@ -1,4 +1,4 @@
-### Addressing Feedback:
+# Addressing Feedback:
 
 Start:Feb.14
 
@@ -7,7 +7,7 @@ Finish:Feb.20
 (All group members)
 
 
-## Code Base of Prototype:
+# Code Base of Prototype:
 
 Start:Feb.14
 
@@ -80,7 +80,7 @@ US07.04.01
 Feb.22-March.08
 
 
-## Code Documentation:
+# Code Documentation:
 
 Start:Feb.28
 
@@ -92,7 +92,7 @@ Xinyi Wu,Han Wang:Approve)
 
 
 
-## Test Cases:
+# Test Cases:
 
 Start:March.1
 
@@ -104,7 +104,7 @@ Xinyi Wu,Han Wang:Approve)
 
 
 
-## Object-Oriented Design:
+# Object-Oriented Design:
 
 Start:March.6
 
@@ -116,7 +116,7 @@ Xinyi Wu,Han Wang:Approve)
 
 
 
-## Release Planning:
+# Release Planning:
 
 Start:March.13
 
@@ -126,7 +126,7 @@ Finish:March.16
 
 
 
-## Reuse Statement:
+# Reuse Statement:
 
 Start:March.13
 
