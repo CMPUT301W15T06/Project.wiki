@@ -101,6 +101,8 @@
 - [definition of test case from wikipedia](http://en.wikipedia.org/wiki/Test_case)
 - [professional definition for test case](http://www.softwaretestinghelp.com/how-to-write-effective-test-cases-test-cases-procedures-and-definitions/)
 
+**travel**: Travel is the movement of people between relatively distant geographical locations, and can involve travel by foot, bicycle, automobile, train, boat, airplane, or other means, with or without luggage, and can be one way or round trip.
+- [definition of travel](http://en.wikipedia.org/wiki/Travel)
 
 #U
 
