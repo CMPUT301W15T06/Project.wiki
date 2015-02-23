@@ -2,7 +2,9 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/MainActivityUITest.java)ClaimOverall(MainActivity)
+[UI Test Code 1](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/MainActivityUITest.java) ClaimOverall(MainActivity)
+
+[UI Test Code 2](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java)
 
 * Use Case Name: RecordClaimantInfo
 * Participating Actors: Claimant
@@ -29,6 +31,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
+[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantDestinationReasonActivityUITest.java)
 
 * Use Case Name: AddDestinationReason
 * Participating actors: Claimant
