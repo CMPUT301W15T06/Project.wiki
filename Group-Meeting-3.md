@@ -1,23 +1,23 @@
-# Group Meeting 2
+# Group Meeting 3
 stand up meeting:
 - **what have we done so far?**
-  - Jingjiao Ni: 
-  - Tianqi Xiao: 
-  - Jiafeng Wu: 
+  - Jingjiao Ni: feedback for glossary and plan, base code
+  - Tianqi Xiao: UI test case for 1&2, and edit UML
+  - Jiafeng Wu: part of UML AND modify the test case
   - Xinyi Pan : 
-  - Xinyi Wu: 
-  - Han Wang: 
+  - Xinyi Wu: draw UML and use case 3&9 parts, add more UI test code
+  - Han Wang: umL, AND TEST case for 8
 - **what are the plan for next?**
-  - Jingjiao Ni: 
-  - Tianqi Xiao: 
-  - Jiafeng Wu: 
+  - Jingjiao Ni: edit UML . DO 4
+  - Tianqi Xiao: PART 4
+  - Jiafeng Wu: test case
   - Xinyi Pan : 
   - Xinyi Wu: 
-  - Han Wang: 
+  - Han Wang: do more on test case
 - **what block you now?**
-  - Jingjiao Ni: 
-  - Tianqi Xiao: 
-  - Jiafeng Wu: 
+  - Jingjiao Ni: UML
+  - Tianqi Xiao: UML problem
+  - Jiafeng Wu: UML problem.
   - Xinyi Pan:  
-  - Xinyi Wu: 
-  - Han Wang: 
+  - Xinyi Wu: how to test textview menu
+  - Han Wang: UML problem
