@@ -1,4 +1,4 @@
-# US01.01.01
+# US01.01.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
@@ -27,7 +27,7 @@
 * Exception:
     1. If claimant enter the wrong format of date, system display error message.
 
-# US01.02.01
+# US01.02.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
@@ -55,7 +55,7 @@
 * Exception: 
     1. If there is no claim, system return to add claim.
 
-# US01.03.01
+# US01.03.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
@@ -126,7 +126,7 @@
 * Exception:
     1. If there is no claim in the list, system return to add claim.
 
-# US01.06.01
+# US01.06.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
