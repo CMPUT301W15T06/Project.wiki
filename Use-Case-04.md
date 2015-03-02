@@ -1,4 +1,4 @@
-#US04.01.01
+#US04.01.01(C)
 
 [US 04.01.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
@@ -49,7 +49,7 @@ Exception:
 10.  If claimant enter the amount is not number, system display error message.
 
 
-#US04.02.01
+#US04.02.01(C)
 
 [US 04.02.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
@@ -76,7 +76,7 @@ Basic Flow:
 3.	System present the category of this expense item.
 
 
-#US04.03.01
+#US04.03.01(C)
 
 [US 04.03.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
@@ -151,7 +151,7 @@ Exception:
 8.  If there is no expense item in the list, system return to add expense item.
 
 
-#US04.05.01
+#US04.05.01(C)
 
 [US 04.05.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
