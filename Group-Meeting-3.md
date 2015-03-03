@@ -4,7 +4,7 @@ stand up meeting:
   - Jingjiao Ni: feedback for glossary and plan, base code
   - Tianqi Xiao: UI test case for 1&2, and edit UML
   - Jiafeng Wu: part of UML AND modify the test case
-  - Xinyi Pan : 
+  - Xinyi Pan :  part of UML AND modify the UI test case for Expense Item
   - Xinyi Wu: draw UML and use case 3&9 parts, add more UI test code
   - Han Wang: umL, AND TEST case for 8
 - **what are the plan for next?**
