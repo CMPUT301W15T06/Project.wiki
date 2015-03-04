@@ -24,7 +24,7 @@ stand up meeting:
 
 
 - documentation: try to write more detail description, the format is fine
-- UI test: all the test case 
+- UI test: all the steps in one UI test case, has to be in the same class
 - singleton: is good
 - itemlist: when the data changed, has to notify the class 
 - addItem in Claim: whether the item added when the user requested (click the botton), has to in the controller
