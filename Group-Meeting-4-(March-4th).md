@@ -1,23 +1,41 @@
 # Group Meeting 4
 stand up meeting:
 - **what have we done so far?**
-  - Jingjiao Ni: 
-  - Tianqi Xiao: 
+  - Jingjiao Ni: change the code base for our new design
+  - Tianqi Xiao: code documentation 
   - Jiafeng Wu: 
   - Xinyi Pan : 
-  - Xinyi Wu: 
-  - Han Wang: 
+  - Xinyi Wu: modify UI test case for use case 1
+  - Han Wang: modify UI test case for use case 4
 - **what are the plan for next?**
   - Jingjiao Ni: 
-  - Tianqi Xiao: 
-  - Jiafeng Wu: 
+  - Tianqi Xiao: finish code documentation this week 
+  - Jiafeng Wu: modify the test case
   - Xinyi Pan : 
-  - Xinyi Wu: 
-  - Han Wang: 
+  - Xinyi Wu: modify more Ui test case 
+  - Han Wang: continue modify UI test case
 - **what block you now?**
   - Jingjiao Ni: 
-  - Tianqi Xiao: 
-  - Jiafeng Wu: 
-  - Xinyi Pan:  
-  - Xinyi Wu: 
-  - Han Wang: 
+  - Tianqi Xiao: check the documentation(google java doc)
+  - Jiafeng Wu: continue to modify the test case
+  - Xinyi Pan:  singleton uml (has to connect)
+  - Xinyi Wu: no
+  - Han Wang: several steps in basic flow, but not in the same activity (check eclass forum--reference activity)
+
+
+- documentation: try to write more detail description, the format is fine
+- UI test: all the test case 
+- singleton: is good
+- itemlist: when the data changed, has to notify the class 
+- addItem in Claim: whether the item added when the user requested (click the botton), has to in the controller
+- the class has to make sense to everyone who take soft engineering student
+- as idiom as possible
+- (student picker is just an example for java, not a good MVC ooa app)
+- always need getter and setter for encapusalation 
+- when the elastic search turn the data to java object, gson has to call the setters
+- in part 4, make sure the app is runnable
+- for ui test, has to test the user case step by step in the correct order. (check eclass forum ) 
+- copy and paste the general parts
+- the uml is missing the elastic search part and the singleton class link with the activity that use it (white diamond)
+- make sure the thing in our release plan in part 4 works!
+- for the gson, add it from build path without private user name.
