@@ -40,3 +40,5 @@
 - [Group Meeting 2](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-2)
 
 - [Group Meeting 3](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-3)
+
+- [Group Meeting 4](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-4)
