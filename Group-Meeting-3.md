@@ -1,7 +1,7 @@
 # Group Meeting 3
 stand up meeting:
 - **what have we done so far?**
-  - Jingjiao Ni: feedback for glossary and plan, base code
+  - Jingjiao Ni: feedback for glossary and plan and base code for part 4
   - Tianqi Xiao: UI test case for 1&2, and edit UML
   - Jiafeng Wu: part of UML AND modify the test case
   - Xinyi Pan :  part of UML AND modify the UI test case for Expense Item
