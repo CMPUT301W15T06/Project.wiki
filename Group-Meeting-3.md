@@ -8,11 +8,11 @@ stand up meeting:
   - Xinyi Wu: draw UML and use case 3&9 parts, add more UI test code
   - Han Wang: umL, AND TEST case for 8
 - **what are the plan for next?**
-  - Jingjiao Ni: edit UML . DO 4
+  - Jingjiao Ni: edit UML . DO part 4
   - Tianqi Xiao: PART 4
   - Jiafeng Wu: test case
-  - Xinyi Pan : 
-  - Xinyi Wu: 
+  - Xinyi Pan : edit Ui test case and uml
+  - Xinyi Wu: edit UI and do the part 4
   - Han Wang: do more on test case
 - **what block you now?**
   - Jingjiao Ni: UML
