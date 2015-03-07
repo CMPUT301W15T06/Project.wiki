@@ -39,14 +39,14 @@
 * Use Case Name: AddDestinationReason
 * Participating actors: Claimant
 * Goal: Add destinations of travel and an associated reason for travel to each destination.
-* Trigger: Claimant long click on a claim, then choose "Detail" in the pop-out option dialog.
+* Trigger: Claimant click on a claim, then choose "Detail" in the pop-out option dialog.
 * Precondition: At least one claim is present in the claim list.
 * Postcondition: New destination and reason are saved or canceled.
 * Basic Flow:
     1. System asks user to choose from “Claimant” or “Approver”.
     2. User choose “Claimant”.
     3. System listing the claims.
-    4. User long click on a desired claim. 
+    4. User click on a desired claim. 
     5. System display a option dialog.
     6. User choose "Detail".
     7. System display the Claimant's information, and a button "Add destination".
@@ -67,14 +67,14 @@
 * Use Case Name: ViewExpenseClaim
 * Participating actors: Claimant
 * Goal: View an expense claim and the details.
-* Trigger: Claimant long click one claim and select “Detail” in the pop-out option dialog.
+* Trigger: Claimant click one claim and select “Detail” in the pop-out option dialog.
 * Precondition: At least one claim is present in the claim list.
 * Postcondition： For success, expense claim detail displayed.
 * Basic Flow:
     1. System asks user to choose from “Claimant” or “Approver”.
     2. User choose “Claimant”.
     3. System listing the claims.
-    4. User long click on a desired claim. 
+    4. User click on a desired claim. 
     5. System display a option dialog.
     6. User choose "Detail".
     7. System display the detail of the expense claim. 
@@ -91,14 +91,14 @@
 * Use Case Name: EditExpenseClaim
 * Participating actors: Claimant
 * Goal: Edit an expense claim while changes are allowed.
-* Trigger: Claimant long click one claim and click “Edit”. in the pop-out option dialog.
+* Trigger: Claimant click one claim and click “Edit”. in the pop-out option dialog.
 * Precondition: At least one claim is present in the claim list. 
 * Postcondition: For success, the edited information saved and displayed.
 * Basic Flow:
     1. System asks user to choose from “Claimant” or “Approver”.
     2. User choose “Claimant”.
     3. System listing the claims.
-    4. User long click on a desired claim. 
+    4. User click on a desired claim. 
     5. System display a option dialog.
     6. Claimant click on “Edit”.
     7. System display the editable detail of this expense item. 
@@ -116,14 +116,14 @@
 * Use Case Name: DeleteExpenseClaim
 * Participating actors: Claimant
 * Goal: Delete an expense claim while changes are allowed.
-* Trigger: Claimant long click one claim and click “Delete” in the pop-out option dialog.
+* Trigger: Claimant click one claim and click “Delete” in the pop-out option dialog.
 * Precondition: At least one claim is present in the claim list. 
 * Postcondition: For success, item deleted.
 * Basic Flow:
     1. System asks user to choose from “Claimant” or “Approver”.
     2. User choose “Claimant”.
     3. System listing the claims.
-    4. User long click on a desired claim. 
+    4. User click on a desired claim. 
     5. System display a option dialog.
     6. Claimant click on “Delete”.
 * Exception:
