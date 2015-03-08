@@ -6,7 +6,7 @@
 
 * Use Case Name: ExpenseClaimListing
 * Participating actors: Claimant
-* Goal: Claimant gets all the expense claims, showing for each claim: the strating date of travel, the destination(s) of travel, the claim status, tags, and total currency amount. 
+* Goal: Claimant gets all the expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amount. 
 * Trigger: Claimant click "Claimant" button. 
 * Precondition: User choose "Claimant" at the beginning.
 * Postcondition: For success, claim listing displayed.
