@@ -28,25 +28,19 @@ Basic Flow:
 
 4.	Claimant browse and select a claim.
 
-5.	System prompt dialog with a list of option.
+5.	System listing the expense item list.
 
-6.	Claimant select “Item List”.
+6.	Claimant click “Add an item”.
 
-7.	System listing the expense item list.
+7.	System prompts claimant to enter the information for the new expense item.
 
-8.	Claimant click “Add an item”.
-
-9.	System prompts claimant to enter the information for the new expense item.
-
-10.	Claimant enter item name and date, then select category from spinner, and enter description, amount, then select unit of currency from spinner, then click “Finish”.
+8.	Claimant enter item date, then select category from spinner, and enter description, amount, then select unit of currency from spinner, then click “Finish”.
 
 Exception:
 
 4.  If there is no claim, system return to add claim.
 
-10.  If claimant enter the wrong format of date, system display error message.
-
-10.  If claimant enter the amount is not number, system display error message.
+8.  If claimant enter the amount is not number, system display error message.
 
 
 #US04.02.01(C)
