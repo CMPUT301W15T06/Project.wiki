@@ -27,7 +27,7 @@ Basic Flow:
 
 Exception: 
 
-5. If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
+5.If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
  
 --------------------------------------------------------------------------------------------------------------------
 
