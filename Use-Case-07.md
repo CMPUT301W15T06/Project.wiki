@@ -23,10 +23,9 @@ Basic Flow:
 3.	System prompt a dialog allowing claimant to choose which action to execute
 
 4.	Claimant chooses "Submit this claim"
-
 5.      System promotes claim list with updated state (submitted)
 
-exception: 
+Exception: 
 
 5. If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
  
