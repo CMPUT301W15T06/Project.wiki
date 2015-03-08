@@ -1,4 +1,4 @@
-# US 07.01.01
+# US 07.01.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
@@ -27,7 +27,7 @@ Basic Flow:
 --------------------------------------------------------------------------------------------------------------------
 
 
-# US 07.02.01
+# US 07.02.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
@@ -59,7 +59,7 @@ Basic Flow:
 --------------------------------------------------------------------------------------------------------------------
 
 
-# US 07.03.01
+# US 07.03.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
@@ -89,7 +89,7 @@ Basic Flow:
 --------------------------------------------------------------------------------------------------------------------
 
 
-# US 07.04.01
+# US 07.04.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
