@@ -26,7 +26,6 @@ Basic Flow:
 5.      System promotes claim list with updated state (submitted)
 
 Exception: 
-
 5. If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
  
 --------------------------------------------------------------------------------------------------------------------
@@ -60,9 +59,9 @@ Basic Flow:
 
 5.	System prompts a dialog shows that there is/are missing value for which expense item, and allows claimant to choose whether to submit it or not
 
- 6.Claimant choose to submit
+6. Claimant choose to submit
 
- 7.System prompts an updated claim list
+7. System prompts an updated claim list
 
 Exception:
 
