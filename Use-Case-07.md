@@ -2,28 +2,33 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
-Use Case Name:	Submit an expense claim for approval
+Use Case Name:	SubmitClaimForApproval
 
 Participating actors:	Claimant
 
 Goal:	Claim status as submitted
 
-Trigger:	Long click on claim and choose Submit 
+Trigger:	Claimant long clicks on claim and choose "Submit this claim"
 
-Precondition:	There is a claim; the claim is not submitted; the claim is approval.
+Precondition:	There is a claim which is approval but not submitted. User is a claimant
 
-Postcondition:	The claim is submitted
+Postcondition:	User submits this claim
 
 Basic Flow:
 
-1.	System prompt a list of claim list
+1.	System prompts a list of claim list
 
-2.	Claimant long click a claim
+2.	Claimant long clicks a claim
 
 3.	System prompt a dialog allowing claimant to choose which action to execute
 
-4.	Claimant choose submit
+4.	Claimant chooses "Submit this claim"
 
+5.      System promotes claim list with updated state (submitted)
+
+exception: 
+5:      If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
+ 
 --------------------------------------------------------------------------------------------------------------------
 
 
@@ -32,11 +37,11 @@ Basic Flow:
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 
-Use Case Name:	Visual warning when submit a claim if there are missing value for expense item
+Use Case Name:	WarningForMissingValueBeforeSubmit
 
 Participating actors:	Claimant
 
-Goal:	Show warning
+Goal:	Visual warning when submit a claim if there are missing value for expense item
 
 Trigger:	Submit the claim 
 
@@ -46,16 +51,22 @@ Postcondition:	Warning shows.
 
 Basic Flow:
 
-1.	System prompt a list of claim list
+1.	System prompts a list of claim list
 
-2.	Claimant long click a claim
+2.	Claimant long clicks a claim
 
-3.	System prompt a dialog allowing claimant to choose which action to execute
+3.	System prompts a dialogue allowing claimant to choose which action to be executed
 
-4.	Claimant choose submit
+4.	Claimant chooses Submit this claim
 
-5.	System prompt a dialog shows that there is/are missing value for which expense item.
+5.	System prompts a dialog shows that there is/are missing value for which expense item, and allows claimant to choose whether to submit it or not
 
+6,      Claimant choose to submit
+
+7.      System prompts an updated claim list
+
+exception:
+6.      Claimant chooses not to submit, system goes back to step 1
 --------------------------------------------------------------------------------------------------------------------
 
 
@@ -64,27 +75,27 @@ Basic Flow:
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 
-Use Case Name:	Submit claim which status of returned
+Use Case Name:	SubmitReturnedClaim
 
 Participating actors:	Claimant
 
 Goal:	Submit claim which status of returned
 
-Trigger:	Submit the claim 
+Trigger:	Claimant clicks "Submit this claim"
 
 Precondition:	There is a claim; the claim is returned.
 
-Postcondition:	Submit the claim
+Postcondition:	User submits a returned claim
 
 Basic Flow:
 
-1.	System prompt a list of claim list
+1.	System prompts a list of claim list
 
-2.	Claimant long click a claim
+2.	Claimant long clicks a claim
 
-3.	System prompt a dialog allowing claimant to choose which action to execute
+3.	System prompts a dialog allowing claimant to choose which action to execute
 
-4.	Claimant choose submit
+4.	Claimant chooses submit
 
 --------------------------------------------------------------------------------------------------------------------
 
@@ -94,17 +105,17 @@ Basic Flow:
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
 
 
-Use Case Name:	Submit claim which status of approved
+Use Case Name:	DenoteApprovedClaim
 
 Participating actors:	Claimant
 
-Goal:	Submit claim which status of approved
+Goal:	Denote an approved claim's state as approved
 
 Trigger:	Submit the claim 
 
-Precondition:	There is a claim; the claim is approved.
+Precondition:	There is an approved claim.
 
-Postcondition:	Submit the claim
+Postcondition:	Claimant denote an approved claim as "approved" and no further change is allowed
 
 Basic Flow:
 
