@@ -26,6 +26,7 @@ Basic Flow:
 5.      System promotes claim list with updated state (submitted)
 
 Exception: 
+
 5. If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
  
 --------------------------------------------------------------------------------------------------------------------
