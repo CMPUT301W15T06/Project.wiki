@@ -1,4 +1,4 @@
-# US02.01.01
+# US02.01.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimListTest.java)
 
@@ -17,7 +17,7 @@
 * Exception: 
     1. If there is no claim in the list, system display a empty list.
 
-# US02.02.01
+# US02.02.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimListTest.java)
 
