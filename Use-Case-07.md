@@ -24,7 +24,7 @@ Basic Flow:
 
 4.	Claimant chooses "Submit this claim"
 
-5.      System promotes claim list with updated state (submitted)
+5. System promotes claim list with updated state (submitted)
 
 exception: 
 5:      If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
@@ -65,6 +65,7 @@ Basic Flow:
 7.      System prompts an updated claim list
 
 exception:
+
 6.      Claimant chooses not to submit, system goes back to step 1
 --------------------------------------------------------------------------------------------------------------------
 
