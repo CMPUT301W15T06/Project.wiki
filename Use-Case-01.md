@@ -82,7 +82,7 @@
     1. If there is no claim, system return to add claim.
     2. If expense item has incomplete information, leave it as blanket and proceed.
 
-# US01.04.01
+# US01.04.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
@@ -107,7 +107,7 @@
 * Exception:
     1. If there is no claim, system return to add claim.
 
-# US01.05.01
+# US01.05.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
 
