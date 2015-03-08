@@ -103,7 +103,7 @@ Basic Flow:
 3.	System present the unit of currency for this expense item.
 
 
-#US04.04.01
+#US04.04.01(C)
 
 [US 04.04.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
@@ -201,7 +201,7 @@ Exception:
 11.  If expense item has incomplete information, leave it as blanket and proceed.
 
 
-#US04.06.01
+#US04.06.01(C)
 
 [US 04.06.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
@@ -256,7 +256,7 @@ Exception:
 13.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item is not editable”.
 
 
-#US04.07.01
+#US04.07.01(C)
 
 [US 04.07.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
@@ -310,7 +310,7 @@ Exception:
 12.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item cannot be deleted”.
 
 
-#US04.08.01
+#US04.08.01(C)
 
 
 [US 04.08.01 Test Case and UI test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
