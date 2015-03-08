@@ -60,13 +60,13 @@ Basic Flow:
 
 5.	System prompts a dialog shows that there is/are missing value for which expense item, and allows claimant to choose whether to submit it or not
 
-6.Claimant choose to submit
+ 6.Claimant choose to submit
 
-7.System prompts an updated claim list
+ 7.System prompts an updated claim list
 
-exception:
+Exception:
 
-6.Claimant chooses not to submit, system goes back to step 1
+ 6.Claimant chooses not to submit, system goes back to step 1
 
 --------------------------------------------------------------------------------------------------------------------
 
