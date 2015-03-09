@@ -131,6 +131,7 @@ Basic Flow:
 5. System promopts an updated claim list with the state of that claim being modified as "approved"
 
 Exception:
+
 5. If the claim has been submitted or approved, system returns to step 1
 
 --------------------------------------------------------------------------------------------------------------------
