@@ -20,7 +20,7 @@ Basic Flow:
 
 2.	Claimant long clicks a claim
 
-3.	System prompt a dialog allowing claimant to choose which action to execute
+3.	System prompts a dialog allowing claimant to choose which action to execute
 
 4.	Claimant chooses "Submit this claim"
 5.      System promotes claim list with updated state (submitted)
@@ -60,7 +60,7 @@ Basic Flow:
 
 5.	System prompts a dialog shows that there is/are missing value for which expense item, and allows claimant to choose whether to submit it or not
 
-6. Claimant choose to submit
+6. Claimant chooses to submit
 
 7. System prompts an updated claim list
 
@@ -120,13 +120,18 @@ Postcondition:	Claimant denote an approved claim as "approved" and no further ch
 
 Basic Flow:
 
-1.	System prompt a list of claim list
+1.	System prompts a list of claim list
 
-2.	Claimant long click a claim
+2.	Claimant long clicks a claim
 
-3.	System prompt a dialog allowing claimant to choose which action to execute
+3.	System prompts a dialog allowing claimant to choose which action to execute
 
-4.	Claimant choose submit
+4.	Claimant chooses "Approve this claim"
+
+5. System promopts an updated claim list with the state of that claim being modified as "approved"
+
+Exception:
+5. If the claim has been submitted or approved, system returns to step 1
 
 --------------------------------------------------------------------------------------------------------------------
 
