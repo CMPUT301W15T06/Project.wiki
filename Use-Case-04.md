@@ -73,7 +73,7 @@ Basic Flow:
 
 5.      System listing the claim, prompting for a selection.
 
-6.     	Claimant click “add a new item” button.
+6.      Claimant click “add a new item” button.
 
 7.	Claimant choose one of category from category spinner (air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies).
 
