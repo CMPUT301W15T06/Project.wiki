@@ -63,11 +63,25 @@ Postcondition:	On success, expense item category displayed.
 
 Basic Flow:
 
-1.	System prompts claimant to enter the information for the new expense item.
+1.	System prompts user to choose from “Claimant” or “Approver”.
 
-2.	Claimant choose one of category from category spinner (air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies).
+2.	User choose “Claimant”.
 
-3.	System present the category of this expense item.
+3.	System listing the claim, prompting for a selection.
+
+4. 	Claimant browse and select a claim.
+
+5.      System listing the claim, prompting for a selection.
+
+6.     	Claimant click “add a new item” button.
+
+7.	Claimant choose one of category from category spinner (air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies).
+
+8.	System present the category of this expense item from spinner.
+
+Exception:
+
+4.  If there is no claim, system return to add claim.
 
 
 #US04.03.01(C)
@@ -90,11 +104,21 @@ Postcondition:	On success, unit of currency for expense item displayed.
 
 Basic Flow:
 
-1.	System prompts claimant to enter the information for the new expense item.
+1.	System prompts user to choose from “Claimant” or “Approver”.
 
-2.	Claimant choose one of currency from unit of currency spinner (CAD, USD, EUR, GBP, CHF, JPY, or CNY.).
+2.	User choose “Claimant”.
 
-3.	System present the unit of currency for this expense item.
+3.	System listing the claim, prompting for a selection.
+
+4. 	Claimant browse and select a claim.
+
+5.      System listing the claim, prompting for a selection.
+
+6.     	Claimant click “add a new item” button.
+
+7.	Claimant choose one of currency from unit of currency spinner (CAD, USD, EUR, GBP, CHF, JPY, or CNY.).
+
+8.	System present the unit of currency for this expense item from spinner.
 
 
 #US04.04.01(C)
@@ -142,7 +166,7 @@ Exception:
 
 4.	If there is no claim, system return to add claim.
 
-8.  If there is no expense item in the list, system return to add expense item.
+8.      If there is no expense item in the list, system return to add expense item.
 
 
 #US04.05.01(C)
@@ -158,7 +182,7 @@ Participating actors:	Claimant
 
 Goal:	View an expense item and its details.
 
-Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then long click one expense item from expense item list, and select “Detail” from pop out dialog.
+Trigger:	Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.
 
 Precondition:	Claimant should have exist item in item list.
 
@@ -174,25 +198,21 @@ Basic Flow:
 
 4.	Claimant browse and select a claim.
 
-5.	System prompt dialog with a list of option.
+5.	System listing the expense item list.
 
-6.	Claimant select “Item List”.
+6.	Claimant browse and select an expense item.
 
-7.	System listing the expense item list.
+7.	System prompts dialog with a list of option.
 
-8.	Claimant browse and select an expense item.
+8.	Claimant select “Detail”.
 
-9.	System prompts dialog with a list of option.
-
-10.	Claimant select “Detail”.
-
-11.	System display the detail of this expense item.
+9.	System display the detail of this expense item.
 
 Exception:
 
 4.	If there is no claim, system return to add claim.
 
-11.  If expense item has incomplete information, leave it as blanket and proceed.
+9.     If expense item has incomplete information, leave it as blanket and proceed.
 
 
 #US04.06.01(C)
@@ -207,7 +227,7 @@ Participating actors:	Claimant
 
 Goal:	Edit an expense item when it allowed changes.
 
-Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then long click one expense item from expense item list, and select “Detail” from pop out dialog. Next, click “Edit this item”.
+Trigger:   Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog. Next, click “Edit this item”.
 
 Precondition:	Claimant selected claim list’s status should be “In progress” or “Returned”. In addition, it should have exist item in item list for this claim.
 
@@ -223,31 +243,27 @@ Basic Flow:
 
 4.	Claimant browse and select a claim.
 
-5.	System prompt dialog with a list of option.
+5.	System listing the expense item list.
 
-6.	Claimant select “Item List”.
+6.	Claimant browse and select an expense item.
 
-7.	System listing the expense item list.
+7.	System prompts dialog with a list of option.
 
-8.	Claimant browse and select an expense item.
+8.	Claimant select “Detail”.
 
-9.	System prompts dialog with a list of option.
+9.	System display the detail of this expense item.
 
-10.	Claimant select “Detail”.
+10.	Claimant click on “Edit this item”.
 
-11.	System display the detail of this expense item.
-
-12.	Claimant click on “Edit this item”.
-
-13.	System display the editable detail of this expense item. 
+11.	System display the editable detail of this expense item. 
 
 Exception:
 
 4.  If there is no claim in the list, system return to add claim.
 
-8.   If there is no expense item in the list, system return to add item.
+6.   If there is no expense item in the list, system return to add item.
 
-13.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item is not editable”.
+10.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item is not editable”.
 
 
 #US04.07.01(C)
@@ -263,7 +279,7 @@ Participating actors:	Claimant
 
 Goal:	Delete an expense item when it allowed changes.
 
-Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then long click one expense item from expense item list, and select “Detail” from pop out dialog. Next, click “Delete this item”.
+Trigger:  Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.  Next, click “Delete this item”.
 
 Precondition:	Claimant selected claim list’s status should be “In progress” or “Returned”. In addition, it should have exist item in item list for this claim.
 
@@ -279,29 +295,25 @@ Basic Flow:
 
 4.	Claimant browse and select a claim.
 
-5.	System prompt dialog with a list of option.
+5.	System listing the expense item list.
 
-6.	Claimant select “Item List”.
+6.	Claimant browse and select an expense item.
 
-7.	System listing the expense item list.
+7.	System prompts dialog with a list of option.
 
-8.	Claimant browse and select an expense item.
+8.	Claimant select “Detail”.
 
-9.	System prompts dialog with a list of option.
+9.	System display the detail of this expense item.
 
-10.	Claimant select “Detail”.
-
-11.	System display the detail of this expense item.
-
-12.	Claimant click on “Delete this item”.
+10.	Claimant click on “Delete this item”.
 
 Exception:
 
 4.	If there is no claim in the list, system return to add claim.
 
-8.   If there is no expense item in the list, system return to add expense item.
+6.      If there is no expense item in the list, system return to add expense item.
 
-12.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item cannot be deleted”.
+10.     If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item cannot be deleted”.
 
 
 #US04.08.01(C)
@@ -331,16 +343,12 @@ Basic Flow:
 
 4.	Claimant browse and select a claim.
 
-5.	System prompt dialog with a list of option.
-
-6.	Claimant select “Item List”.
-
-7.	System presents Item list.
+5.	System listing the expense item list.
 
 Exception: 
 
 4.	If there is no claim in the list, system return to add claim.
 
-7.   If there is no expense item in the list, then User Interface is blanket.
+7.      If there is no expense item in the list, then User Interface is blanket.
 
 
