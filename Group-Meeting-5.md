@@ -21,3 +21,7 @@ stand up meeting:
   - Xinyi Pan:  
   - Xinyi Wu: 
   - Han Wang: 
+
+
+- UML: all the diamonds relation must have multiplicity.
+
