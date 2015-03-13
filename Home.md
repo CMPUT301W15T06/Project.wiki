@@ -27,7 +27,7 @@
 
 # Release Plan
 
-- [Release Plan](https://github.com/CMPUT301W15T06/Project/wiki/Release-Plan)
+- [Release Plan for Part 4](https://github.com/CMPUT301W15T06/Project/wiki/Release-Plan)
 
 # Glossary and Information Source
 
