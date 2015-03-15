@@ -150,23 +150,19 @@ Basic Flow:
 
 4.	Claimant browse and select a claim.
 
-5.	System prompt dialog with a list of option.
+5.	System listing the expense item list.
 
-6.	Claimant select “Item List”.
+6.	Claimant browse and select an expense item.
 
-7.	System listing the expense item list.
+7.	System prompts dialog with a list of option.
 
-8.	Claimant browse and select an expense item.
-
-9.	System prompts dialog with a list of option.
-
-10.	Claimant select “Flag”.
+8.	Claimant select “Flag”.
 
 Exception:
 
 4.	If there is no claim, system return to add claim.
 
-8.      If there is no expense item in the list, system return to add expense item.
+5.      If there is no expense item in the list, system return to add expense item.
 
 
 #US04.05.01(C)
