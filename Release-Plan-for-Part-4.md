@@ -10,35 +10,35 @@
 
 [US01.05.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01#us010501c)
 
-### US02.01.01 
+[US02.01.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-02#us020101c)
 
-### US02.02.01 
+[US02.02.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-02#us020201c)
 
-### US04.01.01 
+[US04.01.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040101c)
 
-### US04.02.01 
+[US04.02.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040201c)
 
-### US04.03.01 
+[US04.03.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040301c)
 
-### US04.04.01 
+[US04.04.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040401c)
 
-### US04.05.01 
+[US04.05.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040501c)
 
-### US04.06.01 
+[US04.06.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040601c)
 
-### US04.07.01 
+[US04.07.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040701c)
 
-### US04.08.01 
+[US04.08.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-04#us040801c)
 
-### US05.01.01
+[US05.01.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-05#us050101c)
 
-### US07.01.01
+[US07.01.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-07#us-070101c)
 
-### US07.02.01 
+[US07.02.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-07#us-070201c)
 
-### US07.03.01 
+[US07.03.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-07#us-070301c)
 
-### US07.04.01
+[US07.04.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-07#us-070401c)
 
 
 # Addressing Feedback:
