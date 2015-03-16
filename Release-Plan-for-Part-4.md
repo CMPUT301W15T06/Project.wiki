@@ -59,7 +59,7 @@ Finish:March.08
 
 Part can be done:
 
-### Jingjiao Ni
+### Jingjiao Ni,Tianqi Xiao
 US01.01.01
 Feb.14-Feb.22
 
@@ -81,6 +81,7 @@ Feb.22-March.08
 US02.02.01
 Feb.22-March.08
 
+### Xinyi Pan,Jiafeng Wu
 US04.01.01
 Feb.14-Feb.22
 
@@ -105,6 +106,7 @@ Feb.22-March.08
 US04.08.01
 Feb.22-March.08
 
+### Xinyi Wu,Han Wang
 US05.01.01
 Feb.14-Feb.22
 
@@ -123,145 +125,87 @@ Feb.22-March.08
 
 # Code Documentation:
 
-Start:March.8
+Start:Feb.28
 
-Finish:March.14
+Finish:March.6
 
-Part can be done:
+(Jingjiao Ni,Tianqi Xiao:Claims;
+Xinyi Pan,Jiafeng Wu:Items;
+Xinyi Wu,Han Wang:Approve)
 
-### Tianqi Xiao
-
-US01.01.01
-Mar.8-Mar14
-
-US01.02.01
-Mar.8-Mar14
-
-US01.03.01
-Mar.8-Mar14
-
-US01.04.01
-Mar.8-Mar14
-
-US01.05.01
-Mar.8-Mar14
-
-US02.01.01
-Mar.8-Mar14
-
-US02.02.01
-Mar.8-Mar14
-
-US04.01.01
-Mar.8-Mar14
-
-US04.02.01
-Mar.8-Mar14
-
-US04.03.01
-Mar.8-Mar14
-
-US04.04.01
-Mar.8-Mar14
-
-US04.05.01
-Mar.8-Mar14
-
-US04.06.01
-Mar.8-Mar14
-
-US04.07.01
-Mar.8-Mar14
-
-US04.08.01
-Mar.8-Mar14
-
-US05.01.01
-Mar.8-Mar14
-
-US07.01.01
-Mar.8-Mar14
-
-US07.02.01
-Mar.8-Mar14
-
-US07.03.01
-Mar.8-Mar14
-
-US07.04.01
-Mar.8-Mar14
 
 
 # Test Cases:
 
 Start:Feb.14
 
-Finish:March.14
+Finish:March.08
 
 
 Part can be done:
 
-### Xinyi Wu, Han Wang
+### Jingjiao Ni,Tianqi Xiao
 US01.01.01
-Feb.14-March.11
+Feb.14-Feb.22
 
 US01.02.01
-Feb.14-March.11
+Feb.14-Feb.22
 
 US01.03.01
-Feb.14-March.11
+Feb.14-Feb.22
 
 US01.04.01
-Feb.14-March.11
+Feb.14-Feb.22
 
 US01.05.01
-Feb.14-March.11
+Feb.22-March.08
 
 US02.01.01
-Feb.14-March.11
+Feb.22-March.08
 
 US02.02.01
-Feb.14-March.11
-
-US07.01.01
-Feb.14-March.15
-
-US07.02.01
-Feb.14-March.15
-
-US07.03.01
-Feb.14-March.15
-
-US07.04.01
-Feb.14-March.15
+Feb.22-March.08
 
 ### Xinyi Pan,Jiafeng Wu
 US04.01.01
-Feb.14-March.15
+Feb.14-Feb.22
 
 US04.02.01
-Feb.14-March.15
+Feb.14-Feb.22
 
 US04.03.01
-Feb.14-March.15
+Feb.14-Feb.22
 
 US04.04.01
-Feb.14-March.15
+Feb.14-Feb.22
 
 US04.05.01
-Feb.14-March.15
+Feb.22-March.08
 
 US04.06.01
-Feb.14-March.15
+Feb.22-March.08
 
 US04.07.01
-Feb.14-March.15
+Feb.22-March.08
 
 US04.08.01
-Feb.14-March.15
+Feb.22-March.08
 
+### Xinyi Wu,Han Wang
 US05.01.01
-Feb.14-March.15
+Feb.14-Feb.22
+
+US07.01.01
+Feb.14-Feb.22
+
+US07.02.01
+Feb.14-Feb.22
+
+US07.03.01
+Feb.22-March.08
+
+US07.04.01
+Feb.22-March.08
 
 
 # Object-Oriented Design:
@@ -270,7 +214,9 @@ Start:March.6
 
 Finish:March.13
 
-(Xinyi Pan)
+(Jingjiao Ni,Tianqi Xiao:Claims;
+Xinyi Pan,Jiafeng Wu:Items;
+Xinyi Wu,Han Wang:Approve)
 
 
 
