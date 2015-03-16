@@ -2,13 +2,13 @@
 
 [US01.01.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01#us010101c)
 
-### US01.02.01 
+[US01.02.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01#us010201c)
 
-### US01.03.01 
+[US01.03.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01#us010301c)
 
-### US01.04.01 
+[US01.04.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01#us010401c)
 
-### US01.05.01 
+[US01.05.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01#us010501c)
 
 ### US02.01.01 
 
