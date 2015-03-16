@@ -30,16 +30,12 @@ Basic Flow:
 
 4.	Claimant browse and select a claim.
 
-5.	System prompt dialog with a list of option.
-
-6.	Claimant select “Item List”.
-
-7.	System listing the expense item list with each item’s information.
+5.	System listing the expense item list with each item’s information.
 
 Exception: 
 
 4.   If there is no claim in the list, system return to add claim.
 
-7.   If there is no expense item in the list, then User interface is blanket.
+5.   If there is no expense item in the list, then User interface is blanket.
 
 
