@@ -1,10 +1,6 @@
 # US01.01.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
-
-[UI Test Code 1](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/MainActivityUITest.java) ClaimOverall(MainActivity)
-
-[UI Test Code 2](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java) (ClaimantAddClaimActivity)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US01_01_01_Test.java)
 
 * Use Case Name: RecordClaimantInfo
 * Participating Actors: Claimant
@@ -26,12 +22,7 @@
 
 # US01.02.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
-
-[UI Test Code 1](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantDestinationReasonActivityUITest.java)
-
-
-[UI Test Code 2](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantClaimDetailActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US01_02_01_Test.java)
 
 * Use Case Name: AddDestinationReason
 * Participating actors: Claimant
@@ -57,9 +48,7 @@
 
 # US01.03.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US01_03_01_Test.java)
 
 * Use Case Name: ViewExpenseClaim
 * Participating actors: Claimant
@@ -81,9 +70,7 @@
 
 # US01.04.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US01_04_01_Test.java)
 
 * Use Case Name: EditExpenseClaim
 * Participating actors: Claimant
@@ -104,9 +91,7 @@
 
 # US01.05.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US01_05_01_Test.java)
 
 * Use Case Name: DeleteExpenseClaim
 * Participating actors: Claimant
