@@ -109,9 +109,7 @@
 
 # US01.06.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimTest.java)
-
-[UI Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddClaimActivityUITest.java)
+[Test Code]()
 
 * Use Case Name: SaveInfo
 * Participating actors: Claimant
