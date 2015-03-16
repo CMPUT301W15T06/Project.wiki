@@ -1,12 +1,5 @@
 #US05.01.01(C)
-
-[US 05.01.01 Test Case (1)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
-
-[US 05.01.01 Test Case (2)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
-
-[US05.01.01 UI test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US05_01_01_Test.java)
-
-
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US05_01_01_Test.java)
 
 Use Case Name:	Expense Item List
 
