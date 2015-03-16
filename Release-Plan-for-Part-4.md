@@ -1,6 +1,6 @@
 # UseCase to mark
 
-### US01.01.01 
+[US01.01.01](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-01#us010101c)
 
 ### US01.02.01 
 
