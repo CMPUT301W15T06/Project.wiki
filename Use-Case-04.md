@@ -2,9 +2,7 @@
 
 [US 04.01.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
-[US 04.01.01 User Interface Test (1)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantAddItemUITest.java)
-
-[US 04.01.01 User Interface Test (2)](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+[US 04.01.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_01_01_Test.java)
 
 Use Case Name:	Add Expense Item
 
@@ -47,7 +45,7 @@ Exception:
 
 [US 04.02.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
-[US 04.02.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+[US 04.02.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_02_01_Test.java)
 
 Use Case Name	Expense Item Category
 
@@ -88,7 +86,7 @@ Exception:
 
 [US 04.03.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
-[US 04.03.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+[US 04.03.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_03_01_Test.java)
 
 Use Case Name:	Expense Item Currency
 
@@ -125,7 +123,7 @@ Basic Flow:
 
 [US 04.04.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
-[US 04.04.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+[US 04.04.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_04_01_Test.java)
 
 
 Use Case Name:	Flag Incompleteness
@@ -169,7 +167,7 @@ Exception:
 
 [US 04.05.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseTest.java)
 
-[US 04.05.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+[US 04.05.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_05_01_Test.java)
 
 
 Use Case Name:	 View Expense Item
@@ -215,7 +213,7 @@ Exception:
 
 [US 04.06.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
-[US 04.06.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+[US 04.06.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_06_01_Test.java)
 
 Use Case Name:	Edit Expense Item
 
@@ -266,7 +264,7 @@ Exception:
 
 [US 04.07.01 Test Case](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
 
-[US 04.07.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantEditItemUITest.java)
+[US 04.07.01 User Interface Test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_07_01_Test.java)
 
 
 Use Case Name:	Delete Expense Item
@@ -315,7 +313,7 @@ Exception:
 #US04.08.01(C)
 
 
-[US 04.08.01 Test Case and UI test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseListTest.java)
+[US 04.08.01 Test Case and UI test](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_07_01_Test.java)
 
 Use Case Name:	Expense List Navigation
 
