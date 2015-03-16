@@ -1,8 +1,6 @@
 # US02.01.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US02_01_01_UiTest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US02_01_01_UiTest.java)
 
 * Use Case Name: ExpenseClaimListing
 * Participating actors: Claimant
@@ -19,9 +17,7 @@
 
 # US02.02.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US02_02_01_UiTest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US02_02_01_UiTest.java)
 
 * Use Case Name: OrderedClaimListing
 * Participating actors: Claimant
