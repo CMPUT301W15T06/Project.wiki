@@ -280,7 +280,7 @@ Start:March.13
 
 Finish:March.16
 
-(Jingjiao Ni, Han Wang)
+(Jingjiao Ni)
 
 
 
