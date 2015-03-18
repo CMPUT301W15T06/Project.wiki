@@ -1,23 +1,25 @@
 # Group Meeting 6
 stand up meeting:
 - **what have we done so far?**
-  - Jingjiao Ni: 
+  - Jingjiao Ni: fix bug in part 4
   - Tianqi Xiao: 
-  - Jiafeng Wu: 
+  - Jiafeng Wu: combine the test case 7 and ui test case together
   - Xinyi Pan : 
-  - Xinyi Wu: 
-  - Han Wang: 
+  - Xinyi Wu: use case 3 
+  - Han Wang: test case for use case 2 and 7
 - **what are the plan for next?**
-  - Jingjiao Ni: 
-  - Tianqi Xiao: 
+  - Jingjiao Ni: code base for part 5
+  - Tianqi Xiao: finish the javadoc and modify the code
   - Jiafeng Wu: 
   - Xinyi Pan : 
-  - Xinyi Wu: 
-  - Han Wang: 
+  - Xinyi Wu: use case 3 and 9
+  - Han Wang: test case for use case 8
 - **what block you now?**
-  - Jingjiao Ni: 
+  - Jingjiao Ni: bad smell( type checking issue)
   - Tianqi Xiao: 
   - Jiafeng Wu: 
-  - Xinyi Pan:  
+  - Xinyi Pan:  ParseException
   - Xinyi Wu: 
-  - Han Wang: 
+  - Han Wang: Runtime exception
+
+- 
