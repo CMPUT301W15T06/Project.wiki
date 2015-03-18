@@ -18,8 +18,10 @@ stand up meeting:
   - Jingjiao Ni: bad smell( type checking issue)
   - Tianqi Xiao: 
   - Jiafeng Wu: 
-  - Xinyi Pan:  ParseException
+  - Xinyi Pan:  ParseException 
   - Xinyi Wu: 
   - Han Wang: Runtime exception
 
-- 
+- UI test error solution:
+  - for the AVD SETUP: set the memory option: set VM heap to 512 or higher.
+
