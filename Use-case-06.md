@@ -10,7 +10,7 @@ Participating actors:	Claimant
 
 Goal:	Add a picture for expense item in case the physical receipt is lost
 
-Trigger:	Long click on the expense item and click photo receipt, then click menu, choose take a photo to go to camera app to take a picture
+Trigger:	click on the expense item and click photo receipt, then click menu, choose take a photo to go to camera app to take a picture
 
 Precondition:	The expense item is editable; There is a camera; There is a receipt
 
@@ -28,7 +28,7 @@ Basic Flow:
 
 5.	System prompt a list of expense list
 
-6.	Claimant long click a expense item
+6.	Claimant click a expense item
 
 7.	System prompt a dialog allowing claimant to choose which action to execute
 
