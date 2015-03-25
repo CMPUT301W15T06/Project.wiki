@@ -73,7 +73,7 @@ Participating actors:	Claimant
 
 Goal:	View the picture of expense item
 
-Trigger:	Long click on the expense item and click photo receipt
+Trigger:	click on the expense item and click photo receipt
 
 Precondition:	There is a picture of the expense item
 
@@ -91,7 +91,7 @@ Basic Flow:
 
 5.	System prompt a list of expense list
 
-6.	Claimant long click a expense item
+6.	Claimant click a expense item
 
 7.	System prompt a dialog allowing claimant to choose which action to execute
 
