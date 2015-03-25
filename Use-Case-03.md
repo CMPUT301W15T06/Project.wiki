@@ -14,7 +14,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 * Basic Flow:
 1. System promotes a list of expense claims.
 2. Claimant long click one of the expense claims.
-3. Claimant click “tags”.
+3. Claimant click “Change tags”.
 4. Claimant select one or more tags on the “tags” menu.
 5. After select them/it, 
     a.claimant click “ok” to confirm the action
@@ -46,8 +46,8 @@ c. if renaming a tag, after rename the tag, click “cancel” to undo the actio
 1. Claimant click tags on the menu(setting).
 2. After select ”tags manage”,
     a. if adding a new tag, type in the name of new tag and click “add”. To continue add a new tag, repeat the same action.
-    b. if deleting a tag, long click the tag you want to delete and click ”delete”
-    c. if renaming a tag, long click the tag you want to rename and click “rename”. Next,    type in the new name of the tag on the shown dialog. Click “ok” if confirming the action or click “cancel” to undo the action.
+    b. if deleting a tag, click the tag you want to delete and click ”delete”
+    c. if renaming a tag, click the tag you want to rename and click “edit”. Next,    type in the new name of the tag on the shown dialog. Click “ok” if confirming the action or click “cancel” to undo the action.
 Exception: if add same name of tag, a dialog will show up to notice that the same tagName has been added.
 
 # US03.03.01
