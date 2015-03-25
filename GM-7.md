@@ -37,3 +37,7 @@ stand up meeting:
 - long click?
 - change the submit claim in setting of the item list
 - if it is submitted, the claim cannot let the user modify
+
+
+- clear the data before the next test 
+- and make sure finish every activity.
