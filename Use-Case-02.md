@@ -9,11 +9,13 @@
 * Precondition: User choose "Claimant" at the beginning.
 * Postcondition: For success, claim listing displayed.
 * Basic Flow:
-    1. System asks user to choose from “Claimant” or “Approver”.
-    2. User chooses “Claimant”.
-    3. System promotes all the claims with information.
-* Exception: 
-    1. If there is no claim in the list, system promotes an empty list.
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System prompts a dialogue asking user to input name.
+    4. User inputs name and click ok.
+    5. System back to main page.
+    6. User chooses “Claimant”.
+    7. System prompts a cliam list of this user. Each claim includes the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.
 
 # US02.02.01(C)
 
@@ -26,8 +28,13 @@
 * Precondition: User choose "Claimant" at the beginning.
 * Postcondition: For success, claim listing displayed with starting date as order parameter.
 * Basic Flow:
-    1. System asks user to choose from “Claimant” or “Approver”.
-    2. User choose “Claimant”.
-    3. System listing all the claims with information in starting date descendant order.
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System prompts a dialogue asking user to input name.
+    4. User inputs name and click ok.
+    5. System back to main page.
+    6. User chooses “Claimant”.
+    7. System prompts a cliam list of this user, in order from most recent to oldest claim.
+
 * Exception: 
     1. If there is no claim in the list, system promotes an empty list.
