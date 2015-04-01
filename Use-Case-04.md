@@ -141,34 +141,19 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_08_01_Test.java)
 
-Use Case Name:	Expense List Navigation
-
-Participating actors:	Claimant
-
-Goal:	an expense item to have minimal navigation steps in the user interface
-
-Trigger:	User choose “claimant” from main page, then long click one of claims and select “Item list”
-
-Precondition:	There must have claim, and the procedure before item list as simple as possible.
-
-Postcondition:	On success, user could go into Item list with 3 simple clicks.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4.	Claimant browse and select a claim.
-
-5.	System listing the expense item list.
-
-Exception: 
-
-4.	If there is no claim in the list, system return to add claim.
-
-7.      If there is no expense item in the list, then User Interface is blanket.
-
-
+* Use Case Name:	Expense List Navigation
+* Participating actors:	Claimant
+* Goal:	an expense item to have minimal navigation steps in the user interface
+* Trigger:	User choose “claimant” from main page, then long click one of claims and select “Item list”
+* Precondition:	There must have claim, and the procedure before item list as simple as possible.
+* Postcondition:	On success, user could go into Item list with 3 simple clicks.
+* Basic Flow:
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System prompts a dialogue asking user to input name.
+    4. User inputs name and click ok. 
+    5. System back to main page. 
+    6. User chooses “Claimant”. 
+    7. System prompts a claim list of this user. 
+    8. Claimant clicks one claim
+    9. System prompts item list of this claim
