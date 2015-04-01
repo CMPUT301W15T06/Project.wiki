@@ -91,96 +91,49 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_06_01_Test.java)
 
-Use Case Name:	Edit Expense Item
+* Use Case Name:	Edit Expense Item
+* Participating actors:	Claimant
+* Goal:	Edit an expense item when it allowed changes.
+* Trigger:   Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog. Next, click “Edit this item”.
+* Precondition:	Claimant selected claim list’s status should be “In progress” or “Returned”. In addition, it should have exist item in item list for this claim.
+* Postcondition:	On success, editable item detail displayed.
+* Basic Flow:
+    1. System prompts item list
+    2. Claimant clicks one item
+    3. System prompts a dialogue with options
+    4. Claimant clicks "Details"
+    5. System prompts item details
+    6. Claimant clicks "Edit this Item"
+    7. System prompts the interface that allows claimant to edit.
+    8. Claimant edit whatever he/she wants then goes back to item list.
+    9. System prompts an updated item list.
+* Exception:
+    7. If the state of the claim is "submitted" or "approved", system prompts warning and reject edition, and go back to step 5.
 
-Participating actors:	Claimant
 
-Goal:	Edit an expense item when it allowed changes.
 
-Trigger:   Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog. Next, click “Edit this item”.
-
-Precondition:	Claimant selected claim list’s status should be “In progress” or “Returned”. In addition, it should have exist item in item list for this claim.
-
-Postcondition:	On success, editable item detail displayed.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4.	Claimant browse and select a claim.
-
-5.	System listing the expense item list.
-
-6.	Claimant browse and select an expense item.
-
-7.	System prompts dialog with a list of option.
-
-8.	Claimant select “Detail”.
-
-9.	System display the detail of this expense item.
-
-10.	Claimant click on “Edit this item”.
-
-11.	System display the editable detail of this expense item. 
-
-Exception:
-
-4.  If there is no claim in the list, system return to add claim.
-
-6.   If there is no expense item in the list, system return to add item.
-
-10.  If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item is not editable”.
 
 
 #US04.07.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_07_01_Test.java)
 
-Use Case Name:	Delete Expense Item
-
-Participating actors:	Claimant
-
-Goal:	Delete an expense item when it allowed changes.
-
-Trigger:  Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.  Next, click “Delete this item”.
-
-Precondition:	Claimant selected claim list’s status should be “In progress” or “Returned”. In addition, it should have exist item in item list for this claim.
-
-Postcondition:	On success, item deleted.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4.	Claimant browse and select a claim.
-
-5.	System listing the expense item list.
-
-6.	Claimant browse and select an expense item.
-
-7.	System prompts dialog with a list of option.
-
-8.	Claimant select “Detail”.
-
-9.	System display the detail of this expense item.
-
-10.	Claimant click on “Delete this item”.
-
-Exception:
-
-4.	If there is no claim in the list, system return to add claim.
-
-6.      If there is no expense item in the list, system return to add expense item.
-
-10.     If this expense item is not belong to the claim which status is “In progress” or “Returned”, display error message “This expense item cannot be deleted”.
+* Use Case Name:	Delete Expense Item
+* Participating actors:	Claimant
+* Goal:	Delete an expense item when it allowed changes.
+* Trigger:  Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.  Next, click “Delete this item”.
+* Precondition:	Claimant selected claim list’s status should be “In progress” or “Returned”. In addition, it should have exist item in item list for this claim.
+* Postcondition:	On success, item deleted.
+* Basic Flow:
+    1. System prompts item list
+    2. Claimant clicks one item
+    3. System prompts a dialogue with options
+    4. Claimant clicks "Details"
+    5. System prompts item details
+    6. Claimant clicks "Delete this Item"
+    7. System deletes this itme and prompts an updated item list.
+* Exception:
+    7. If the state of the claim is "submitted" or "approved", system prompts warning and reject deleting, and go back to step 5.
 
 
 #US04.08.01(C)
