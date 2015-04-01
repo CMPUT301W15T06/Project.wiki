@@ -23,7 +23,9 @@
     10. Claimant clicks action and choose "Always" or "Just once" to start action
     11. System start another application to get a photographic receipt
     12. Claimant choose to accept it or not
+
     12.1. If accept: go to step 13
+
     12.2. If not accept, go to step 11
     13. System prompts photographic receipt.
 
