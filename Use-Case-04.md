@@ -15,29 +15,13 @@ Precondition:	Entry of an expense item to have minimal required navigation in th
 Postcondition:	New expense item is saved or canceled
 
 Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4.	Claimant browse and select a claim.
-
-5.	System listing the expense item list.
-
-6.	Claimant click “Add an item”.
-
-7.	System prompts claimant to enter the information for the new expense item.
-
-8.	Claimant enter item date, then select category from spinner, and enter description, amount, then select unit of currency from spinner, then click “Finish”.
-
-Exception:
-
-4.  If there is no claim, system return to add claim.
-
-8.  If claimant enter the amount is not number, system display error message.
-
+    1. System prompts claim list.
+    2. Claimant clicks one cliam
+    3. System prompts details
+    4. Claimant clicks "Add an item"
+    5. System prompts claimant to enter the information for the new expense item. 
+    6. Claimant enter item date, then select category from spinner, and enter description, amount, then select unit of currency from spinner, and return to item list.
+    7. System prompts updated item list
 
 #US04.02.01(C)
 
