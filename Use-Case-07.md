@@ -2,34 +2,18 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_01_01_UiTest.java)
 
-Use Case Name:	SubmitClaimForApproval
-
-Participating actors:	Claimant
-
-Goal:	Claim status as submitted
-
-Trigger:	Claimant long clicks on claim and choose "Submit this claim"
-
-Precondition:	There is a claim which is approval but not submitted. User is a claimant
-
-Postcondition:	User submits this claim
-
-Basic Flow:
-
-1.	System prompts a list of claim list
-
-2.	Claimant long clicks a claim
-
-3.	System prompts a dialog allowing claimant to choose which action to execute
-
-4.	Claimant chooses "Submit this claim"
-5.      System promotes claim list with updated state (submitted)
-
-Exception: 
-
-5.If there are missing values in this claim, system promotes a dialogue, asking the claimant whether to submit it or not
- 
---------------------------------------------------------------------------------------------------------------------
+* Use Case Name:	SubmitClaimForApproval
+* Participating actors:	Claimant
+* Goal:	Claim status as submitted
+* Trigger:	Claimant clicks on option menu and choose "Submit this claim"
+* Precondition:	There is a claim which is approval but not submitted. User is a claimant
+* Postcondition:	User submits this claim
+* Basic Flow:
+    1. System prompts details of a claim
+    2. Claimant clicks option menu
+    3. System prompts an option list
+    4. Claimant clicks "Submit this claim"
+    5. System change claim status to "submitted"
 
 # US 07.02.01(C)
 
