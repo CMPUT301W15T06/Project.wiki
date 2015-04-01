@@ -54,7 +54,7 @@
     17. System prompts an updated destination list
 
 * Exception: 
-8.        If there is no claim, system return to step 7.
+    8. If there is no claim, system return to step 7.
 
 # US01.03.01(C)
 
