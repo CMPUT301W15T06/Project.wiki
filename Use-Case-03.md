@@ -21,6 +21,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     7. System prompts a tag list
     8. Claimant checks desired tag(s) and goes back to claim list
     9. System prompts an updated claim list
+
 *Exception: 
     7. If there's no tag, system goes back to step 1
     7.1. Claimant clicks option menu
