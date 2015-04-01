@@ -61,7 +61,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     4. System prompts a tag list
     5. 1. If add new tag: Claimant inputs new tag and click "Add"
        2. If rename tage: 
-          1.Claimant clicks tag
+          1. Claimant clicks tag
           2. System prompts a dialogue with option list
           3. Claimant clicks "Edit"
           4. System prompts a dialogue asking claimant to input new name
