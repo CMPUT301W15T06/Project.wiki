@@ -83,11 +83,13 @@
 * Precondition:               Approver knows which claim to choose
 * Postcondition:              Story book promotes expense item list of this expense claim, and some of its details.
 * Basic Flow:
-* 1. System promote a list of expense claims
-* 2. Approver long clicks one expense claim which approver wants to get expense item list from
-* 3. System promotes a dialogue asking approver to choose action
-* 4. Approver choose “Item List”
-* 5. System promotes expense item list of this expense claim, including its name, date, category, description, price (amount and unit of currency) and whether a photographic receipt exists.
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System prompts a dialogue asking user to input name.
+    4. User inputs name and click ok. 
+    5. System back to main page. 
+    6. User chooses “Approver”.
+    7. System prompts a submitted claim list, for each entry, the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt are shown.
 
 
 # US08.05.01:
@@ -103,14 +105,13 @@
 * Precondition:               Approver knows which item’s receipt they want to check
 * Postcondition:              Story book promotes the photographic receipt for the item
 * Basic Flow:
-* 1. System promotes a list of expense item
-* 2. Approver long click one item which contains photo receipt
-* 3. System promotes a dialogue allowing approver to choose which action to execute
-* 4. Approver choose “Photo recipt”
-* 5. System checks if there is a recipt
-*   5.1. If there exists a recipt, system promotes recipt
-*   5.2. If recipt does not exist, system promotes dialogue to warning user there is no recipt
-
+    1. System prompts a item list
+    2. Approver clicks one item
+    3. System prompts a dialogue with options
+    4. Approver clicks "Photo Receipt"
+    5. System prompts photographic receipt
+* Exception:
+    5. If there's no receipt, go back to step 1
 
 # US08.06.01:
 
@@ -203,10 +204,10 @@
 * Precondition:             User is a claimant
 * Postcondition:            Claim is not returned or approved
 * Basic Flow:
-* 1. System promotes list view of expense claims
-* 2. Claimant long clicks one expense cliam
-* 3. System promotes a list of actions
-*   4.1. Claimant chooses "Approve"
-*   4.2. Claimant chooses "Return"
-* 5. System promotes warning to tell claimant request is refused
-* 6. System promotes list view without changing anything
+    1. System promotes list view of expense claims
+    2. Claimant clicks one expense cliam
+    3. System promotes a list of actions
+      4.1. Claimant chooses "Approve"
+      4.2. Claimant chooses "Return"
+    5. System promotes warning to tell claimant request is refused
+    6. System promotes list view without changing anything
