@@ -64,8 +64,8 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     5.2.3. Claimant clicks "Edit"
     5.2.4. System prompts a dialogue asking claimant to input new name
     5.2.5. Claimant inputs new name and goes back to tag list
-        5.2.5.1. Claimant clicks "cancel", no change will be done
-        5.2.5.2. Claimant clicks "OK"
+    5.2.5.1. Claimant clicks "cancel", no change will be done
+    5.2.5.2. Claimant clicks "OK"
     5.3.1. If delete tage: Claimant clicks tag
     5.3.2. System prompts a dialogue with option list
     5.3.3. Claimant clicks "Delete"
