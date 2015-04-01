@@ -2,19 +2,19 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_01_01_Test.java)
 
-Use Case Name:	Add Expense Item
+*Use Case Name:	Add Expense Item
 
-Participating Actors:	Claimant
+*Participating Actors:	Claimant
 
-Goal:	Add one or more expense item to an expense claim with date, category, description, amount, unit of currency
+*Goal:	Add one or more expense item to an expense claim with date, category, description, amount, unit of currency
 
-Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then click “Add an item” button
+*Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then click “Add an item” button
 
-Precondition:	Entry of an expense item to have minimal required navigation in the user interface and Claimant should have exist claim in claim list.
+*Precondition:	Entry of an expense item to have minimal required navigation in the user interface and Claimant should have exist claim in claim list.
 
-Postcondition:	New expense item is saved or canceled
+*Postcondition:	New expense item is saved or canceled
 
-Basic Flow:
+*Basic Flow:
     1. System prompts claim list.
     2. Claimant clicks one cliam
     3. System prompts details
