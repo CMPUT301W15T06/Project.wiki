@@ -23,7 +23,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     9. System prompts an updated claim list
 
 * Exception: 
-    * 7. If there's no tag, system goes back to step 1
+    * vii. If there's no tag, system goes back to step 1
     * 7.1. Claimant clicks option menu
     7.2. System prompts a dialogue with option list
     7.3. Claimant clicks "Manage Tag"
