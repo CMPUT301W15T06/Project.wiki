@@ -36,6 +36,18 @@ Start: April.15
 
 Finish: April.30
 
+### Xinyi Pan, Jiafeng Wu:
+Add backgroud pictures
+
+### Jingjiao Ni:
+Modify claim list and item list
+
+### Xinyi Wu, Han Wang:
+Allow approver add comment for returned claim
+grey out useless buttons
+
+### Tianqi Xiao:
+send email (including all information of one claim) to others
 
 # Test Cases:
 
@@ -43,6 +55,18 @@ Start: April.15
 
 Finish: April.30
 
+### Xinyi Pan, Jiafeng Wu:
+Add backgroud pictures
+
+### Jingjiao Ni:
+Modify claim list and item list
+
+### Xinyi Wu, Han Wang:
+Allow approver add comment for returned claim
+grey out useless buttons
+
+### Tianqi Xiao:
+send email (including all information of one claim) to others
 
 # Requirements Specification:
 
