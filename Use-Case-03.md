@@ -60,16 +60,18 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     3. Claimant clicks "Manage Tag"
     4. System prompts a tag list
     5. 1. If add new tag: Claimant inputs new tag and click "Add"
-       1. If rename tage: Claimant clicks tag
-          1. System prompts a dialogue with option list
-    5.2.3. Claimant clicks "Edit"
-    5.2.4. System prompts a dialogue asking claimant to input new name
-    5.2.5. Claimant inputs new name and goes back to tag list
-    5.2.5.1. Claimant clicks "cancel", no change will be done
-    5.2.5.2. Claimant clicks "OK"
-    5.3.1. If delete tage: Claimant clicks tag
-    5.3.2. System prompts a dialogue with option list
-    5.3.3. Claimant clicks "Delete"
+       2. If rename tage: 
+          1.Claimant clicks tag
+          2. System prompts a dialogue with option list
+          3. Claimant clicks "Edit"
+          4. System prompts a dialogue asking claimant to input new name
+          5. Claimant inputs new name and goes back to tag list
+             1.Claimant clicks "cancel", no change will be done
+             2. Claimant clicks "OK"
+       3. If delete tage: 
+          1. Claimant clicks tag
+          2. System prompts a dialogue with option list
+          3. Claimant clicks "Delete"
     6. System prompts an updated tag list
 
 
