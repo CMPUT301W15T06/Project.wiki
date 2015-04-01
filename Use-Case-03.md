@@ -87,11 +87,16 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 * Precondition                        Should be claimant, have some tags in tag list and know what tags you would like to select
 * Postcondition                       Click “ok” to confirm the action or “cancel” to undo the action
 * Basic Flow:
-1. Claimant click tags on the menu(setting).
-2. After select ”tags”, a dialog called “select tags” appears.
-3. Select one or more tags 
-4. a. click “ok” to filter the expense claims by the selected tags
-    b. click “cancel” to undo the action
+    1. System prompts a claim list.
+    2. Claimant clicks option menu
+    3. System prompts an option list
+    4. Claimant clicks "Fliter by Tags"
+    5. System prompts tag list
+    6. Claimant check zero or more tag
+    6.1.1. Claimant clicks "Fliter Model"
+    6.1.2. System prompts claims who has checked tag(s)
+    6.2.1. Claimant clicks "Show All Model"
+    6.2.2. System prompts all claims
 
 
 
