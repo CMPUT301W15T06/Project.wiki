@@ -24,13 +24,13 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 
 * Exception: 
     * vii. If there's no tag, system goes back to step 1
-    * 7.1. Claimant clicks option menu
-    7.2. System prompts a dialogue with option list
-    7.3. Claimant clicks "Manage Tag"
-    7.4. System prompts a tag list
-    7.5. Claimant inputs new tag and click "Add"
-    7.6. System prompts an updated tag list
-    7.7. System goes back to step 1
+    * vii.1. Claimant clicks option menu
+    * vii.2. System prompts a dialogue with option list
+    * vii.3. Claimant clicks "Manage Tag"
+    * vii.4. System prompts a tag list
+    * vii.5. Claimant inputs new tag and click "Add"
+    * vii.6. System prompts an updated tag list
+    * vii.7. System goes back to step 1
 
 
 
@@ -97,7 +97,6 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     6.1.2. System prompts claims who has checked tag(s)
     6.2.1. Claimant clicks "Show All Model"
     6.2.2. System prompts all claims
-
 
 
 
