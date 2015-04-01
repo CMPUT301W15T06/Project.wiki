@@ -9,16 +9,20 @@
 * Precondition: User is a claimant.
 * Postcondition: Claimant saves or cancels new expense claim.
 * Basic Flow:
-    1. System asks user to choose from “Claimant” or “Approver”.
-    2. User chooses “Claimant”.
-    3. System promotes the claim list
-    4. Claimant clicks on the option button.
-    5. System promotes a dialog with a list of option.
-    6. Claimant selects “Add a new claim”.
-    7. System promotes the information form, with "Name". "starting date" and "ending date".
-    8. Claimant enters his/her name under "Name", the starting date of the travel under "starting date", and the ending date of the travel under "ending date".
-    11. Claimant clicks “Finish”.
-    12. System promotes updated claim list.
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System promotes a dialogue asking user to input name.
+    4. Claimant inputs name and click ok. 
+    5. System back to main page. 
+    6. User chooses “Claimant”. 
+    7. System promotes a cliam list of this user. 
+    8. Claimant clicks on the option button.
+    11. System promotes a dialog with a list of option.
+    12. Claimant selects “Add a new claim”. System promotes updated claim list.
+    13. System promotes the information form, with "starting date" and "ending date".
+    14. Claimant chooses the starting date of the travel under "starting date", and the ending date of the travel under "ending date".
+    15. Claimant goes back to claim list.
+    16. System promotes an updated claim list.
 
 # US01.02.01(C)
 
