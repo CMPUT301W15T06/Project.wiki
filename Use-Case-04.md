@@ -21,39 +21,18 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_02_01_Test.java)
 
-Use Case Name	Expense Item Category
-
-Participating actors:	Claimant
-
-Goal:	Choose category for an expense item from one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
-
-Trigger:	Claimant click the category spinner, select category from spinner.
-
-Precondition:	Category options includes air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
-
-Postcondition:	On success, expense item category displayed.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4. 	Claimant browse and select a claim.
-
-5.      System listing the claim, prompting for a selection.
-
-6.      Claimant click “add a new item” button.
-
-7.	Claimant choose one of category from category spinner (air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies).
-
-8.	System present the category of this expense item from spinner.
-
-Exception:
-
-4.  If there is no claim, system return to add claim.
+* Use Case Name	Expense Item Category
+* Participating actors:	Claimant
+* Goal:	Choose category for an expense item from one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
+* Trigger:	Claimant click the category spinner, select category from spinner.
+* Precondition:	Category options includes air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
+* Postcondition:	On success, expense item category displayed.
+* Basic Flow:
+    1. System prompts interface asking claimant to edit item
+    2. Claimant clicks spinner under "category"
+    3. System prompts category list, including air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, and supplies.
+    4. Claimant choose one of these options
+    5. System prompts updated interface
 
 
 #US04.03.01(C)
