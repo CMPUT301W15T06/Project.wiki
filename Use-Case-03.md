@@ -95,13 +95,12 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     4. Claimant clicks "Fliter by Tags"
     5. System prompts tag list
     6. Claimant check zero or more tag
-       1.
-         1. Claimant clicks "Fliter Model"
+       1. Filter
+         1. Claimant clicks "Filter Model"
          2. System prompts claims who has checked tag(s)
-       2.
+       2. Not Filter
          1. Claimant clicks "Show All Model"
          2. System prompts all claims
-
 
 
 
