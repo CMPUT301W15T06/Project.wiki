@@ -4,61 +4,28 @@
 
 [UI TEST CODE](https://github.com/CMPUT301W15T06/Project/commit/1396f85eace167a85e5f3f728802c3ea184e8e7c)
 
-Use Case Name:	Take picture of receipt
-
-Participating actors:	Claimant
-
-Goal:	Add a picture for expense item in case the physical receipt is lost
-
-Trigger:	click on the expense item and click photo receipt, then click menu, choose take a photo to go to camera app to take a picture
-
-Precondition:	The expense item is editable; There is a camera; There is a receipt
-
-Postcondition:	The picture of receipt save to the expense item
-
-Basic Flow:
-
-1.	System prompt a list of claim list
-
-2.	Claimant long click a claim
-
-3.	System prompt a dialog allowing claimant to choose which action to execute
-
-4.	Claimant choose item list
-
-5.	System prompt a list of expense list
-
-6.	Claimant click a expense item
-
-7.	System prompt a dialog allowing claimant to choose which action to execute
-
-8.	Claimant click Photo receipt
-
-9.	System prompt UI of picture of receipt.
-
-        9.1.	There is a picture of receipt already exist
-
-        9.2.	There is no picture
-
-10.	If there is no picture of expense item, claimant click menu.
-
-11.	System prompt a dialog allowing claimant to choose which action to execute
-
-12.	Claimant choose Take a photo
-
-13.	System prompt a dialog to let claimant to choose which camera app to use
-
-14.	Claimant choose a camera app
-
-15.	System open the camera app
-
-16.	Claimant take a picture of receipt
-
-17.	System prompt a choice to save or cancel
-
-18.	Claimant choose save to save the picture into the expense item
-
---------------------------------------------------------------------------------------------------------------------
+* Use Case Name:	Take picture of receipt
+* Participating actors:	Claimant
+* Goal:	Add a picture for expense item in case the physical receipt is lost
+* Trigger:	click on the expense item and click photo receipt, then click menu, choose take a photo to go to camera app to take a picture
+* Precondition:	The expense item is editable; There is a camera; There is a receipt
+* Postcondition:	The picture of receipt save to the expense item
+* Basic Flow:
+    1. System prompts a item list
+    2. Claimant clicks one item
+    3. System prompts an option list
+    4. Claimant clicks "Photo Recipt"
+    5. System show a position for recipt
+    6. Claimant clicks option menu
+    7. System prompts an option list
+    8. Claimant clicks "Add a photographic Receipt"
+    9. Sysem prompts a dialogue asking claimant to choose which application to use
+    10. Claimant clicks action and choose "Always" or "Just once" to start action
+    11. System start another application to get a photographic receipt
+    12. Claimant choose to accept it or not
+    12.1. If accept: go to step 13
+    12.2. If not accept, go to step 11
+    13. System prompts photographic receipt.
 
 
 # US 06.02.01(C)
