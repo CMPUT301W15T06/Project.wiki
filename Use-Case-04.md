@@ -57,85 +57,35 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_04_01_Test.java)
 
-Use Case Name:	Flag Incompleteness
-
-Participating actors:	Claimant
-
-Goal:	Flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.
-
-Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then long click one expense item from expense item list, and select “Flag” from pop out dialog.
-
-Precondition:	Claimant should have exist item in item list.
-
-Postcondition:	On success, expense item is flagged for further editing.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4.	Claimant browse and select a claim.
-
-5.	System listing the expense item list.
-
-6.	Claimant browse and select an expense item.
-
-7.	System prompts dialog with a list of option.
-
-8.	Claimant select “Flag”.
-
-Exception:
-
-4.	If there is no claim, system return to add claim.
-
-5.      If there is no expense item in the list, system return to add expense item.
-
+* Use Case Name:	Flag Incompleteness
+* Participating actors:	Claimant
+* Goal:	Flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.
+* Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then long click one expense item from expense item list, and select “Flag” from pop out dialog.
+* Precondition:	Claimant should have exist item in item list.
+* Postcondition:	On success, expense item is flagged for further editing.
+* Basic Flow:
+    1. System prompts an item list
+    2. Claimant clicks one item
+    3. System prompts a dialogue with options
+    4. Claimant clicks "Flag/Deflag for Incompleteness"
+    5. System change state of "Incompleteness" of this item and prompts updated item list
 
 #US04.05.01(C)
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_05_01_Test.java)
 
-Use Case Name:	 View Expense Item
-
-Participating actors:	Claimant
-
-Goal:	View an expense item and its details.
-
-Trigger:	Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.
-
-Precondition:	Claimant should have exist item in item list.
-
-Postcondition：	On success, expense item detail displayed.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4.	Claimant browse and select a claim.
-
-5.	System listing the expense item list.
-
-6.	Claimant browse and select an expense item.
-
-7.	System prompts dialog with a list of option.
-
-8.	Claimant select “Detail”.
-
-9.	System display the detail of this expense item.
-
-Exception:
-
-4.	If there is no claim, system return to add claim.
-
-9.     If expense item has incomplete information, leave it as blanket and proceed.
-
+* Use Case Name:	 View Expense Item
+* Participating actors:	Claimant
+* Goal:	View an expense item and its details.
+* Trigger:	Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.
+* Precondition:	Claimant should have exist item in item list.
+* Postcondition：	On success, expense item detail displayed.
+* Basic Flow:
+    1. System prompts item list
+    2. Claimant clicks one item
+    3. System prompts a dialogue with options
+    4. Claimant clicks "Details"
+    5. System prompts item details
 
 #US04.06.01(C)
 
