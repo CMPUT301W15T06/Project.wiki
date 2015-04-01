@@ -11,9 +11,16 @@
 * Precondition:               User is an approver
 * Postcondition:              System promotes claim list and part of details
 * Basic Flow:
-* 1. System promote question to ask user to choose their roll
-* 2. User choose “approver”
-* 3. System lists all submitted claims, including the name of claim, date destination, tags, total spends and approver name
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System prompts a dialogue asking user to input name.
+    4. User inputs name and click ok. 
+    5. System back to main page. 
+    6. User chooses “Approver”.
+    7. System prompts a submitted claim list
+    8. Approver long clicks a claim
+    9. System prompts a dialogue with options
+    10. Approver clicks "Return this claim"
 
 # US08.02.01:
 
@@ -28,9 +35,13 @@
 * Precondition:               User is an approver
 * Postcondition:              Claims are listed from oldest to most recent
 * Basic Flow:
-* 1. System promote question to ask user to choose their roll
-* 2. User choose “approver”
-* 3. System get start date and sorted by date, and sort the list, putting oldest claim on the top of the list, the most recent on the bottom
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System prompts a dialogue asking user to input name.
+    4. User inputs name and click ok. 
+    5. System back to main page. 
+    6. User chooses “Approver”.
+    7. System prompts a submitted claim list, ordered by starting date
 
 
 # US08.03.01:
@@ -47,12 +58,17 @@
 * Precondition:               Approver knows which claim to choose
 * Postcondition:              Story book shows all the details of one expense claim
 * Basic Flow:
-* 1. System promotes the list of expense claims
-* 2. Approver long clicks one expense claim which approver wants to get details from
-* 3. System promotes a list of actions for approver to choose
-* 4. Approver choose “details”
-* 5. System promotes name, date range, and expense items of this expense claim.
-
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User clicks "Change user" .
+    3. System prompts a dialogue asking user to input name.
+    4. User inputs name and click ok. 
+    5. System back to main page. 
+    6. User chooses “Approver”.
+    7. System prompts a submitted claim list
+    8. Approver clicks one claim
+    9. System prompts option list
+    10. Approver clicks "Details"
+    11. System prompts all details of this claim
 
 # US08.04.01:
 
