@@ -39,35 +39,18 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_03_01_Test.java)
 
-Use Case Name:	Expense Item Currency
-
-Participating actors:	Claimant
-
-Goal:	Choose unit of currency for an expense item from CAD, USD, EUR, GBP, CHF, JPY, or CNY.
-
-Trigger:	Claimant click the unit of currency spinner, select currency from spinner.
-
-Precondition:	Unit of currency options include CAD, USD, EUR, GBP, CHF, JPY, or CNY.
-
-Postcondition:	On success, unit of currency for expense item displayed.
-
-Basic Flow:
-
-1.	System prompts user to choose from “Claimant” or “Approver”.
-
-2.	User choose “Claimant”.
-
-3.	System listing the claim, prompting for a selection.
-
-4. 	Claimant browse and select a claim.
-
-5.      System listing the claim, prompting for a selection.
-
-6.     	Claimant click “add a new item” button.
-
-7.	Claimant choose one of currency from unit of currency spinner (CAD, USD, EUR, GBP, CHF, JPY, or CNY.).
-
-8.	System present the unit of currency for this expense item from spinner.
+* Use Case Name:	Expense Item Currency
+* Participating actors:	Claimant
+* Goal:	Choose unit of currency for an expense item from CAD, USD, EUR, GBP, CHF, JPY, or CNY.
+* Trigger:	Claimant click the unit of currency spinner, select currency from spinner.
+* Precondition:	Unit of currency options include CAD, USD, EUR, GBP, CHF, JPY, or CNY.
+* Postcondition:	On success, unit of currency for expense item displayed.
+* Basic Flow:
+    1. System prompts interface asking claimant to edit item
+    2. Claimant clicks spinner under "category"
+    3. System prompts currency list, including CAD, USD, EUR, GBP, CHF, JPY, and CNY
+    4. Claimant clicks one of them
+    5. System prompts updated interface
 
 
 #US04.04.01(C)
