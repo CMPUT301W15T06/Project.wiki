@@ -4,11 +4,11 @@ stand up meeting:
   - Jingjiao Ni: fix the problem in code base and add part 5
   - Tianqi Xiao: 
   - Jiafeng Wu: 
-  - Xinyi Pan : 
+  - Xinyi Pan : edit UML
   - Xinyi Wu: rewrite the use case 1-4
   - Han Wang: modify the use case and test
 - **what are the plan for next?**
-  - Jingjiao Ni: 
+  - Jingjiao Ni: code base for map stuff
   - Tianqi Xiao: code documentation
   - Jiafeng Wu: test case
   - Xinyi Pan : test case
