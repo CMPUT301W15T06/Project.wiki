@@ -21,8 +21,7 @@
     12. Claimant selects “Add a new claim”. System promotes updated claim list.
     13. System prompts the information form, with "starting date" and "ending date".
     14. Claimant chooses the starting date of the travel under "starting date", and the ending date of the travel under "ending date".
-    15. Claimant goes back to claim list.
-    16. System prompts an updated claim list.
+    15. System prompts an updated claim list.
 
 # US01.02.01(C)
 
@@ -98,7 +97,7 @@
     5. System prompts a dialogue with option list.
     6. claimant clicks "Edit this claim"
     7. System prompts interface of changing starting date and ending date
-    8. Claimant changes dates and goes back.
+    8. Claimant changes dates.
     9. System prompts updated item list.
 * Exception:
     2. If there is no cliam, go back to step 1.
@@ -141,5 +140,5 @@
     5. System back to main page. 
     6. User chooses “Claimant”. 
     7. System prompts a cliam list of this user. 
-    8. Claimant choose to make change
+    8. Claimant choose to make change.
     9. System save data.
