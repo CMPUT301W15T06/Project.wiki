@@ -2,7 +2,7 @@
 stand up meeting:
 - **what have we done so far?**
   - Jingjiao Ni: fix the problem in code base and add part 5
-  - Tianqi Xiao: 
+  - Tianqi Xiao: some changes in code documentation
   - Jiafeng Wu: 
   - Xinyi Pan : edit UML
   - Xinyi Wu: rewrite the use case 1-4
