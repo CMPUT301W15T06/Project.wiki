@@ -16,7 +16,7 @@ stand up meeting:
   - Han Wang: test case
 - **what block you now?**
   - Jingjiao Ni: how to st location in map view (like select a point on the map)
-  - Tianqi Xiao: 
+  - Tianqi Xiao: how to st the param description
   - Jiafeng Wu: 
   - Xinyi Pan:  
   - Xinyi Wu: 
