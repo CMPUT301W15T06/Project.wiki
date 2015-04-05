@@ -2,7 +2,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_01_01_Test.java)
 
-* Use Case Name:	Add Expense Item
+* Use Case Name:	AddExpenseItem
 * Participating Actors:	Claimant
 * Goal:	Add one or more expense item to an expense claim with date, category, description, amount, unit of currency
 * Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then click “Add an item” button
@@ -21,7 +21,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_02_01_Test.java)
 
-* Use Case Name	Expense Item Category
+* Use Case Name:	ExpenseItemCategory
 * Participating actors:	Claimant
 * Goal:	Choose category for an expense item from one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies.
 * Trigger:	Claimant click the category spinner, select category from spinner.
@@ -39,7 +39,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_03_01_Test.java)
 
-* Use Case Name:	Expense Item Currency
+* Use Case Name:	ExpenseItemCurrency
 * Participating actors:	Claimant
 * Goal:	Choose unit of currency for an expense item from CAD, USD, EUR, GBP, CHF, JPY, or CNY.
 * Trigger:	Claimant click the unit of currency spinner, select currency from spinner.
@@ -57,7 +57,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_04_01_Test.java)
 
-* Use Case Name:	Flag Incompleteness
+* Use Case Name:	FlagIncompleteness
 * Participating actors:	Claimant
 * Goal:	Flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.
 * Trigger:	Claimant long click one claim and choose Item List from pop out dialog, then long click one expense item from expense item list, and select “Flag” from pop out dialog.
@@ -74,7 +74,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_05_01_Test.java)
 
-* Use Case Name:	 View Expense Item
+* Use Case Name:	 ViewExpenseItem
 * Participating actors:	Claimant
 * Goal:	View an expense item and its details.
 * Trigger:	Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.
@@ -91,7 +91,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_06_01_Test.java)
 
-* Use Case Name:	Edit Expense Item
+* Use Case Name:	EditExpenseItem
 * Participating actors:	Claimant
 * Goal:	Edit an expense item when it allowed changes.
 * Trigger:   Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog. Next, click “Edit this item”.
@@ -118,7 +118,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_07_01_Test.java)
 
-* Use Case Name:	Delete Expense Item
+* Use Case Name:	DeleteExpenseItem
 * Participating actors:	Claimant
 * Goal:	Delete an expense item when it allowed changes.
 * Trigger:  Claimant click one claim, then click one item from Item List, and select “Detail” from pop out dialog.  Next, click “Delete this item”.
@@ -141,7 +141,7 @@
 
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_08_01_Test.java)
 
-* Use Case Name:	Expense List Navigation
+* Use Case Name:	ExpenseListNavigation
 * Participating actors:	Claimant
 * Goal:	an expense item to have minimal navigation steps in the user interface
 * Trigger:	User choose “claimant” from main page, then long click one of claims and select “Item list”
