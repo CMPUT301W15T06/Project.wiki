@@ -119,6 +119,7 @@
     4. Claimant clicks option menu.
     5. System prompts a dialogue with option list
     6. Claimant clicks “Delete this Claim”.
+    7. System prompts an updated claim list.
 * Exception:
     2. If there is no cliam, go back to step 1.
 
