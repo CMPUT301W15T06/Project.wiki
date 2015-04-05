@@ -162,7 +162,7 @@
 #US04.09.01(C)
 
 
-[Test Code]()
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US04_09_01_Test.java)
 
 * Use Case Name:	GeolocationToItem
 * Participating actors:	Claimant
