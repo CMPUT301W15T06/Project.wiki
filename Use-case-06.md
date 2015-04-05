@@ -41,7 +41,7 @@
     2. Claimant clicks one item
     3. System prompts an option list
     4. Claimant clicks "Photo Recipt"
-    5 If receipt exists, system prompts receipt
+    5 If receipt exists, system prompts receipt.
       If receipt doesn't exist, system prompts position reserved for receipt
 
 
