@@ -55,11 +55,12 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
     b. if deleting a tag, click the tag you want to delete and click “delete”
     c. if renaming a tag, after rename the tag,  click “Ok” or "Cancel"
 * Basic Flow:
-    1. Claimant clicks option menu
-    2. System prompts a dialogue with option list
-    3. Claimant clicks "Manage Tag"
-    4. System prompts a tag list
-    5. 1. If add new tag: Claimant inputs new tag and click "Add"
+    1. System prompts claim list
+    2. Claimant clicks option menu
+    3. System prompts a dialogue with option list
+    4. Claimant clicks "Manage Tag"
+    5. System prompts a tag list
+    6. 1. If add new tag: Claimant inputs new tag and click "Add"
        2. If rename tage: 
           1. Claimant clicks tag
           2. System prompts a dialogue with option list
