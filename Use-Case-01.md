@@ -147,7 +147,7 @@
 
 # US01.07.01(C)
 
-[Test Code]()
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US01_07_01_Test.java)
 
 * Use Case Name: AttachGeolocation
 * Participating actors: Claimant
