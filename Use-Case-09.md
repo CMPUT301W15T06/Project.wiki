@@ -11,6 +11,8 @@
 * Precondition:      should be claimant and get connectivity
 * Postcondition:                    None(claims are pushed)
 * Basic Flow:
-    1. Claimant click the menu (setting) list
-    2. Claimant click “push online”
+    1. Claimant chooses to add a new claim
+    2. System pushes claim online as soon as it gets connectivity
+    3. Claimant edits claim
+    4. System updates information as soon as it gets connectivity
 * Exception: if click "push online" and no internet, a dialog will appears to notify "no internet connect".
