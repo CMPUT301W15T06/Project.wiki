@@ -41,8 +41,8 @@
     2. Claimant clicks one item
     3. System prompts an option list
     4. Claimant clicks "Photo Recipt"
-    5.1. If receipt exists, system prompts receipt
-    5.2. If receipt doesn't exist, system prompts position reserved for receipt
+    5 If receipt exists, system prompts receipt
+      If receipt doesn't exist, system prompts position reserved for receipt
 
 
 # US 06.03.01(C)
