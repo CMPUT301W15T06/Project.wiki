@@ -1,8 +1,6 @@
 # US 06.01.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
-
-[UI TEST CODE](https://github.com/CMPUT301W15T06/Project/commit/1396f85eace167a85e5f3f728802c3ea184e8e7c)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US06_01_01_Test.java)
 
 * Use Case Name:	TakePictureOfReceipt
 * Participating actors:	Claimant
@@ -26,9 +24,7 @@
 
 # US 06.02.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
-
-[UI TEST CODE](https://github.com/CMPUT301W15T06/Project/commit/1396f85eace167a85e5f3f728802c3ea184e8e7c)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US06_02_01_Test.java)
 
 * Use Case Name:	ViewReceiptOfItem
 * Participating actors:	Claimant
@@ -48,9 +44,7 @@
 
 # US 06.03.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
-
-[UI TEST CODE](https://github.com/CMPUT301W15T06/Project/commit/1396f85eace167a85e5f3f728802c3ea184e8e7c)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US06_03_01_Test.java)
 
 * Use Case Name:	DeleteReceiptOfItem
 * Participating actors:	Claimant
@@ -71,9 +65,7 @@
 
 # US 06.04.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseItemReceiptTest.java)
-
-[UI test ](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverReciptActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US06_04_01_Test.java)
 
 * Use Case Name:	Picture size
 
