@@ -1,8 +1,6 @@
 # US09.01.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
-
-[UI Test Code] (https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantClaimListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US09_01_01_Test.java)
 
 * Use name case:                PushExpenseOnline
 * Participating actor:              Claimant
