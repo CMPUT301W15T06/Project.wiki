@@ -31,3 +31,18 @@
     1. System prompts a world map
     2. Claimant choose location on map
     3. System prompts GPS location under the map and save data
+
+# US10.03.01
+
+[Test Code]()
+
+* Use case name:              ViewGeolocation
+* Participating actors:       Claimant
+* Goal:                       view a geolocation on map
+* Trigger:                    claimant chooses to view location
+* Precondition:               User is a claimant
+* Postcondition:              claimant view a set or attached location on map
+* Basic Flow:
+    1. Claimant choose to view a set or attached location
+    2. System prompts a map, which specifies location by red spot. And system prompts GPS location under map
+
