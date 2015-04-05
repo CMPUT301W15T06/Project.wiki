@@ -1,8 +1,6 @@
 # US03.01.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US03_01_01_Test.java)
 
 * Use name case                  GiveClaimTags
 * Participating actor            Claimant
@@ -36,10 +34,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 
 # US03.02.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagListTest.java)
-
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US03_02_01_Test.java)
 
 
 * Use name case                     ManageClaimTags
@@ -78,9 +73,7 @@ After select “tags”, click “ok” to confirm or “cancel” to undo “ta
 
 # US03.03.01
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/TagInClaimTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantTagListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US03_03_01_Test.java)
 
 
 * Use name case                       FilterByTags
