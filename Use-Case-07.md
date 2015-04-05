@@ -1,6 +1,6 @@
 # US 07.01.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_01_01_UiTest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_01_01_Test.java)
 
 * Use Case Name:	SubmitClaimForApproval
 * Participating actors:	Claimant
@@ -17,7 +17,7 @@
 
 # US 07.02.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_02_01_UiTest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_02_01_Test.java)
 
 * Use Case Name:	WarningForMissingValueBeforeSubmit
 * Participating actors:	Claimant
@@ -35,7 +35,7 @@
 
 # US 07.03.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_03_01_UiTest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_03_01_Test.java)
 
 * Use Case Name:	SubmitReturnedClaim
 * Participating actors:	Claimant
@@ -49,7 +49,7 @@
 
 # US 07.04.01(C)
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_04_01_UiTest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_04_01_Test.java)
 
 * Use Case Name:	DenoteApprovedClaim
 * Participating actors:	Claimant
@@ -63,7 +63,7 @@
 
 # US 07.05.01
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ExpenseClaimStatus.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US07_05_01_Test.java)
 
 * Use Case Name:	See the name of the approver and any comment(s)
 * Participating actors:	Claimant
