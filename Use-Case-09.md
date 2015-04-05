@@ -4,13 +4,13 @@
 
 [UI Test Code] (https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ClaimantClaimListActivityUITest.java)
 
-* Use name case                    PushExpenseOnline
-* Participating actor              Claimant
-* Goal                             Edit claims and items offline and push info online while connected
-* Tigger                           As claimant, click “push online” in menu list
-* Precondition                     should be claimant and get connectivity
-* Postcondition                    None(claims are pushed)
-Basic Flow:
-1. Claimant click the menu (setting) list
-2. Claimant click “push online”
-Exception: if click "push online" and no internet, a dialog will appears to notify "no internet connect".
+* Use name case:                PushExpenseOnline
+* Participating actor:              Claimant
+* Goal                :             Edit claims and items offline and push info online while connected
+* Tigger               :            As claimant, click “push online” in menu list
+* Precondition:      should be claimant and get connectivity
+* Postcondition:                    None(claims are pushed)
+* Basic Flow:
+    1. Claimant click the menu (setting) list
+    2. Claimant click “push online”
+* Exception: if click "push online" and no internet, a dialog will appears to notify "no internet connect".
