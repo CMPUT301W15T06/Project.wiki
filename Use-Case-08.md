@@ -1,8 +1,6 @@
 # US08.01.01
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_01_01_Test.java)
 
 * Use case name:              ViewExpenseClaimList
 * Participating actors:       Approver
@@ -24,9 +22,7 @@
 
 # US08.02.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_02_01_Test.java)
 
 * Use case name:              ListClaimsByDate
 * Participating actors:       None
@@ -46,9 +42,7 @@
 
 # US08.03.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimDetailListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimDetailListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_03_01_Test.java)
 
 
 * Use case name:              ViewSubmittedClaimDetials
@@ -72,9 +66,8 @@
 
 # US08.04.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverItemListTest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_04_01_Test.java)
 
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverItemListActivityUITest.java)
 
 * Use case name:              ViewExpenseItemList
 * Participating actors:       Approver
@@ -94,9 +87,7 @@
 
 # US08.05.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverReciptTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverReciptActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_05_01_Test.java)
 
 * Use case name:              ViewPhotoReceipt
 * Participating actors:       Approver
@@ -115,9 +106,7 @@
 
 # US08.06.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_06_01_Test.java)
 
 * Use case name:              AddExpenseClaimComment
 * Participating actors:       Approver
@@ -141,9 +130,7 @@
 
 # US08.07.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_07_01_Test.java)
 
 * Use case name:              ReturnExpenseClaim
 * Participating actors:       Approver
@@ -167,9 +154,7 @@
 
 # US08.08.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_09_01_Test.java)
 
 * Use case name:              ApproveExpenseClaim
 * Participating actors:       Approver
@@ -193,9 +178,7 @@
 
 # US08.09.01:
 
-[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListTest.java)
-
-[UI Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/ApproverClaimListActivityUITest.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_09_01_Test.java)
 
 * Use case name:            RefuseClaimantChanging
 * Participating actors:     Claimant
