@@ -1,6 +1,6 @@
 # US10.01.01
 
-[Test Code]()
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US10_01_01_Test.java)
 
 * Use case name:              SetHomeGeolocation
 * Participating actors:       Claimant
@@ -19,7 +19,7 @@
 
 # US10.02.01
 
-[Test Code]()
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US10_02_01_Test.java)
 
 * Use case name:              SpecifyGeolocation
 * Participating actors:       Claimant
@@ -34,7 +34,7 @@
 
 # US10.03.01
 
-[Test Code]()
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US10_03_01_Test.java)
 
 * Use case name:              ViewGeolocation
 * Participating actors:       Claimant
