@@ -143,3 +143,27 @@
     7. System prompts a cliam list of this user. 
     8. Claimant choose to make change.
     9. System save data.
+
+
+# US01.07.01(C)
+
+[Test Code]()
+
+* Use Case Name: AttachGeolocation
+* Participating actors: Claimant
+* Goal: Save the information claimant entered
+* Trigger: Claimant choose to make change to claim list or claim
+* Precondition: User is a claimant
+* Postcondition: For success, user saves information in system
+* Basic Flow:
+    1. System prompts a destination list.
+    2. Claimant clicks "Add a destination" .
+    3. System prompts space for user to fill in destination and reason.
+    4. Claimant inputs destination and reason and go back to destination list. 
+    5. System prompts updated destination list. 
+    6. Claimant clicks one destination. 
+    7. System prompts a dialogue with option list. 
+    8. Claimant chooses "Attach a geolocation".
+    9. System prompts a map.
+    10. Claimant clicks on the map
+    11. System saves the GPS location of the spot chosen by claimant.
