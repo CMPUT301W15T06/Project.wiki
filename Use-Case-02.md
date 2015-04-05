@@ -19,7 +19,7 @@
 
 # US02.02.01(C)
 
-[Test Code](hhttps://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US02_02_01_Test.java)
+[Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US02_02_01_Test.java)
 
 * Use Case Name: OrderedClaimListing
 * Participating actors: Claimant
