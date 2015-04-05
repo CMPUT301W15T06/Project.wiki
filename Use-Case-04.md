@@ -157,3 +157,26 @@
     7. System prompts a claim list of this user. 
     8. Claimant clicks one claim
     9. System prompts item list of this claim
+
+
+#US04.09.01(C)
+
+
+[Test Code]()
+
+* Use Case Name:	GeolocationToItem
+* Participating actors:	Claimant
+* Goal:	attach a geolocation to an editable expense item
+* Trigger:	Claimant clicks "Attach a geolocation" in dialogue
+* Precondition:	There exists at least one item
+* Postcondition:	On success, claimant add geolocation to an item.
+* Basic Flow:
+    1. System prompts an item list.
+    2. User clicks an item.
+    3. System prompts a list of options.
+    4. User clicks "Attach a geolocation. 
+    5. System prompts a map. 
+    6. User chooses geolocation on map. 
+    7. System prompts longitute and latitute. 
+    8. Claimant back to item list
+    9. System marks "Geolocation" of this item as "HAVE"
