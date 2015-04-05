@@ -21,6 +21,8 @@
 
 - [Use Case 09](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-09)
 
+- [Use Case 10](https://github.com/CMPUT301W15T06/Project/wiki/Use-Case-10)
+
 # User Interface, Mockups and Storyboard
 
 - [User Interface, Mockups and Storyboard](https://github.com/CMPUT301W15T06/Project/wiki/User-Interface,-Mockups-and-Storyboard)
