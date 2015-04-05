@@ -19,13 +19,9 @@
     6. Claimant clicks option menu
     7. System prompts an option list
     8. Claimant clicks "Add a photographic Receipt"
-    9. Sysem prompts a dialogue asking claimant to choose which application to use
-    10. Claimant clicks action and choose "Always" or "Just once" to start action
-    11. System start another application to get a photographic receipt
-    12. Claimant choose to accept it or not
-    12.1. If accept: go to step 13
-    12.2. If not accept, go to step 11
-    13. System prompts photographic receipt.
+    9. System starts camera application to get a photographic receipt
+    10. Claimant takes photo and returns to app
+    11. System prompts photographic receipt.
 
 
 # US 06.02.01(C)
