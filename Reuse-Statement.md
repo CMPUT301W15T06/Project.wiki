@@ -38,7 +38,22 @@
 
     Author: Chirag Raval
 
-5. 
+5. ESClient.java
+
+   [https://github.com/joshua2ua/AndroidElasticSearch](https://github.com/joshua2ua/AndroidElasticSearch)
+
+   AndroidElasticSearch
+
+   Author: Joshua Campbell
+
+6. Hit.java
+
+   [https://github.com/joshua2ua/AndroidElasticSearch](https://github.com/joshua2ua/AndroidElasticSearch)
+
+   AndroidElasticSearch
+
+   Author: Joshua Campbell
+
 
 
 
