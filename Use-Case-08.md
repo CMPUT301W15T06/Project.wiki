@@ -27,8 +27,9 @@
 * Precondition:               User is an approver
 * Postcondition:              Claims are listed from oldest to most recent
 * Basic Flow:
-    1. User chooses “Approver”.
-    2. System prompts a submitted claim list, ordered by starting date
+    1. System asks user to input name and choose from “Claimant” or “Approver”.
+    2. User chooses “Approver”.
+    3. System prompts a submitted claim list, ordered by starting date
 
 
 # US08.03.01:
