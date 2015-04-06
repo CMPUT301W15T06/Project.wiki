@@ -1,8 +1,7 @@
 # Object Oriented Analysis and Design
 [Object Oriented Analysis and Design](https://github.com/CMPUT301W15T06/Project/wiki/Object-Oriented-Analysis-and-Design)
 
-# App Video
-- [YouTube Link](https://youtu.be/O9lms2mkfJ8)
+# License
 
 # Use Case
 
@@ -62,4 +61,4 @@
 
 # Advertisement for the app
 
-- [ Travel Claim Tracker ] (https://www.youtube.com/watch?v=O9lms2mkfJ8&feature=youtu.be)
+- [ youtube link ] (https://www.youtube.com/watch?v=O9lms2mkfJ8&feature=youtu.be)
