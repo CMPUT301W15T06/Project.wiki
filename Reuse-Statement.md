@@ -4,11 +4,19 @@
 
    - addPhoto Function : 
 
-     [https://eclass.srv.ualberta.ca/mod/resource/view.php?id=1314790(https://eclass.srv.ualberta.ca/mod/resource/view.php?id=1314790)
+     [https://eclass.srv.ualberta.ca/mod/resource/view.php?id=1314790](https://eclass.srv.ualberta.ca/mod/resource/view.php?id=1314790)
 
      (Author is unknown, cannot trace by git blame)
 
    - onActivityResult Function : 
+
+     [https://eclass.srv.ualberta.ca/mod/resource/view.php?id=1314790](https://eclass.srv.ualberta.ca/mod/resource/view.php?id=1314790)
+
+     (Author is unknown, cannot trace by git blame)
+
+     [ http://stackoverflow.com/questions/3879992/get-bitmap-from-an-uri-android]( http://stackoverflow.com/questions/3879992/get-bitmap-from-an-uri-android)
+
+     Author: Mark Ingram
 
      
 
