@@ -82,15 +82,14 @@
 * Basic Flow:
 
     1. Claimant choose to accept a image file
-
     2.	Sysadmin will test the image file to be under 65536 bytes in size
 
-    2.1	Image size under 65536 bytes
+      a.Image size under 65536 bytes
 
-    2.2	Image size more than 65536 bytes
+      b.Image size more than 65536 bytes
 
     3.	Save the image
 
-    3.1 if image size more than 65536 bytes, resize the image
+      c.If image size more than 65536 bytes, resize the image
 
 
