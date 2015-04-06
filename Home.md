@@ -51,3 +51,7 @@
 - [Group Meeting 6](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-6)
 
 - [Group Meeting 7](https://github.com/CMPUT301W15T06/Project/wiki/Group-Meeting-7)
+
+# Reuse Statement
+
+- [Reuse statement](https://github.com/CMPUT301W15T06/Project/wiki/Reuse-Statement)
