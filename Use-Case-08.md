@@ -44,17 +44,13 @@
 * Precondition:               Approver knows which claim to choose
 * Postcondition:              Story book shows all the details of one expense claim
 * Basic Flow:
-    1. System asks user to input name and choose from “Claimant” or “Approver”.
-    2. User clicks "Change user" .
-    3. System prompts a dialogue asking user to input name.
-    4. User inputs name and click ok. 
-    5. System back to main page. 
-    6. User chooses “Approver”.
-    7. System prompts a submitted claim list
-    8. Approver clicks one claim
-    9. System prompts option list
-    10. Approver clicks "Details"
-    11. System prompts all details of this claim
+    1. System asks user to choose from “Claimant” or “Approver”.
+    2. User chooses “Approver”.
+    3. System prompts a submitted claim list
+    4. Approver clicks one claim
+    5. System prompts option list
+    6. Approver clicks "Details"
+    7. System prompts all details of this claim
 
 # US08.04.01:
 
