@@ -84,7 +84,13 @@
 * Use Case Name:	See the name of the approver and any comment(s)
 * Participating actors:	Claimant
 * Goal:	See the name of the approver and any comment(s)
-* Trigger:	Long click on claim, choose approve info
-* Precondition:	There is a claim; the claim is approved or submitted
-* Postcondition:	See the informations
+* Trigger:	Click on "Approver and Comments" in option menu
+* Precondition:	The claim is approved or submitted
+* Postcondition:	Approver and comments are prompted
 * Basic Flow:
+    1. System prompts claim list
+    2. Claimant clicks one claim
+    3. System prompts item list of this claim
+    4. Claimant clicks option menu
+    5. System prompts option list
+    6. Claimant prompts infomation of approver and their comment
