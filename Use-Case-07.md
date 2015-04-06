@@ -44,7 +44,13 @@
 * Precondition:	There is a claim; the claim is returned.
 * Postcondition:	User submits a returned claim
 * Basic Flow:
-
+    1. System prompts a claim list
+    2. Claimant clicks on a returned claim
+    3. System prompts item list of this claim
+    4. Claimant clicks option menu
+    5. System prompts a dialogue of option list
+    6. Claimant clicks "Submit this claim"
+    7. System change state of this claim to "Submitted"
 
 
 # US 07.04.01(C)
@@ -58,7 +64,14 @@
 * Precondition:	There is an approved claim.
 * Postcondition:	Claimant denote an approved claim as "approved" and no further change is allowed
 * Basic Flow:
-
+    1. System prompts a claim list
+    2. Claimant clicks an approved claim
+    3. System prompts the item list of this claim
+    4. Claimant edits this claim
+       a. Claimant clicks "Add item"
+       b. Claimant clicks option menu and choose "delete this claim"
+       c. Claimant clicks option menu and choose "Edit this claim"
+    5. System prompts warning message and refuse request of edition to an approved claim
 
 
 # US 07.05.01
