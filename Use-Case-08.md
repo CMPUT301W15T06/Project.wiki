@@ -27,13 +27,8 @@
 * Precondition:               User is an approver
 * Postcondition:              Claims are listed from oldest to most recent
 * Basic Flow:
-    1. System asks user to input name and choose from “Claimant” or “Approver”.
-    2. User clicks "Change user" .
-    3. System prompts a dialogue asking user to input name.
-    4. User inputs name and click ok. 
-    5. System back to main page. 
-    6. User chooses “Approver”.
-    7. System prompts a submitted claim list, ordered by starting date
+    1. User chooses “Approver”.
+    2. System prompts a submitted claim list, ordered by starting date
 
 
 # US08.03.01:
