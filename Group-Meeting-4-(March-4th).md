@@ -3,15 +3,15 @@ stand up meeting:
 - **what have we done so far?**
   - Jingjiao Ni: change the code base for our new design
   - Tianqi Xiao: code documentation 
-  - Jiafeng Wu: 
-  - Xinyi Pan : 
+  - Jiafeng Wu: modify test case 6,7
+  - Xinyi Pan : edit Uml, modify test case 4,5
   - Xinyi Wu: modify UI test case for use case 1
   - Han Wang: modify UI test case for use case 4
 - **what are the plan for next?**
-  - Jingjiao Ni: 
+  - Jingjiao Ni: code base
   - Tianqi Xiao: finish code documentation this week 
   - Jiafeng Wu: modify the test case
-  - Xinyi Pan : 
+  - Xinyi Pan : write more test case
   - Xinyi Wu: modify more Ui test case 
   - Han Wang: continue modify UI test case
 - **what block you now?**
