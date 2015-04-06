@@ -68,8 +68,11 @@
     2. Claimant clicks an approved claim
     3. System prompts the item list of this claim
     4. Claimant edits this claim
+
        a. Claimant clicks "Add item"
+
        b. Claimant clicks option menu and choose "delete this claim"
+
        c. Claimant clicks option menu and choose "Edit this claim"
     5. System prompts warning message and refuse request of edition to an approved claim
 
