@@ -10,15 +10,11 @@
 * Postcondition:              System promotes claim list and part of details
 * Basic Flow:
     1. System asks user to input name and choose from “Claimant” or “Approver”.
-    2. User clicks "Change user" .
-    3. System prompts a dialogue asking user to input name.
-    4. User inputs name and click ok. 
-    5. System back to main page. 
-    6. User chooses “Approver”.
-    7. System prompts a submitted claim list
-    8. Approver long clicks a claim
-    9. System prompts a dialogue with options
-    10. Approver clicks "Return this claim"
+    2. User chooses “Approver”.
+    3. System prompts a submitted claim list
+    4. Approver long clicks a claim
+    5. System prompts a dialogue with options
+    6. Approver clicks "Return this claim"
 
 # US08.02.01:
 
