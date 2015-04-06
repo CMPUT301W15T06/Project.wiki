@@ -18,6 +18,14 @@
 
      Author: Mark Ingram
 
+2. ClaimantReceiptController:
+
+   - addPhoto Function : 
+
+     [http://stackoverflow.com/questions/9224056/android-bitmap-to-base64-string](http://stackoverflow.com/questions/9224056/android-bitmap-to-base64-string) 
+
+     Author: jeet
+
      
 
 
