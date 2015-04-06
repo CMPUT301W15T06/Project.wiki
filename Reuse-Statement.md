@@ -1,6 +1,6 @@
 # use of third-party libraries：
 
-1. ClaimantReceiptActivity: 
+1. ClaimantReceiptActivity.java: 
 
    - addPhoto Function : 
 
@@ -18,15 +18,27 @@
 
      Author: Mark Ingram
 
-2. ClaimantReceiptController:
+2. ClaimantReceiptController.java:
 
    - addPhoto Function : 
 
      [http://stackoverflow.com/questions/9224056/android-bitmap-to-base64-string](http://stackoverflow.com/questions/9224056/android-bitmap-to-base64-string) 
 
-     Author: jeet
+     Author: jeet    Edit by: Graeme
 
-     
+3.  EditDatePickerFragment.java
+
+    [http://developer.android.com/guide/topics/ui/controls/pickers.html](http://developer.android.com/guide/topics/ui/controls/pickers.html)
+
+     Apache 2.0 license
+
+4.  NetworkStateReceiver.java
+
+    [http://stackoverflow.com/questions/12157130/internet-listener-android-example](http://stackoverflow.com/questions/12157130/internet-listener-android-example)
+
+    Author: Chirag Raval
+
+5. 
 
 
 
