@@ -2,6 +2,7 @@
 [Object Oriented Analysis and Design](https://github.com/CMPUT301W15T06/Project/wiki/Object-Oriented-Analysis-and-Design)
 
 # License
+[Project LICENSE](https://github.com/CMPUT301W15T06/Project/wiki/LICENSE)
 
 # Use Case
 
