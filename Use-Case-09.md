@@ -6,8 +6,8 @@
 * Participating actor:              Claimant
 * Goal                :             Edit claims and items offline and push info online while connected
 * Tigger               :            As claimant, click “push online” in menu list
-* Precondition:      should be claimant and get connectivity
-* Postcondition:                    None(claims are pushed)
+* Precondition:      should be claimant
+* Postcondition:                    claims are pushed
 * Basic Flow:
     1. Claimant chooses to add a new claim
     2. System pushes claim online as soon as it gets connectivity
