@@ -123,22 +123,15 @@
 * Use case name:              ReturnExpenseClaim
 * Participating actors:       Approver
 * Goal:                       Return a submitted expense claim to update claim, and ask approver to set name
-* Trigger:                    Approver long clicks one of the claims and choose “Return”
+* Trigger:                    Approver clicks one of the claims and choose “Return”
 * Precondition:               Approver knows which claim to return
 * Postcondition:              The claim is returned and more update is allowed
 * Basic Flow:
 * 1. System promotes expense item list
-* 2. Approver long clicks the claim to be returned
+* 2. Approver clicks the claim to be returned
 * 3. System promotes a list of actions for approver to choose
-* 4. Approver choose “Approve”
-* 5. System promotes space for approver to set name
-* 6. Approver inputs name
-* 7. Last chance for approver to choose to return claim or not
-*   7.1. Approver clicks “Ok”
-*     7.1.1. System saves name, changes state to “returned” and returns to list view
-*   7.2. Approver clicks “Cancel”
-*     7.2.1. System returns to list view without saving or changing state
-
+* 4. Approver choose “Return this claim”
+* 5. System promotes updated submitted claim list
 
 # US08.08.01:
 
