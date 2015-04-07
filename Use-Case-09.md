@@ -13,4 +13,3 @@
     2. System pushes claim online as soon as it gets connectivity
     3. Claimant edits claim
     4. System updates information as soon as it gets connectivity
-* Exception: if click "push online" and no internet, a dialog will appears to notify "no internet connect".
