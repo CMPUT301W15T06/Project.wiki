@@ -10,15 +10,9 @@
 
 create a new method called showLocation().
 
-  - In ApproverClaimListActivity.java, it extracted a method outside of onClick function, and create a 
+  - In ApproverClaimListActivity.java, it extracted a method outside of onClick function, and create a some new method that separate each if-else into methods called itemChoice(), approve(), returnClaim(), comment(), addComment().
 
-some new method that separate each if-else into methods called itemChoice(), approve(), returnClaim(), 
-
-comment(), addComment().
-
-   - In ApproverItenListActivity.java, it extracted a method outside of onClick function, and create a 
-
-new method called click().
+   - In ApproverItenListActivity.java, it extracted a method outside of onClick function, and create a new method called click().
 
 - God Class: At the beginning, we only have one controller. But now we change the controller to several controllers that controller different functions.
 
