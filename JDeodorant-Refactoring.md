@@ -2,7 +2,7 @@
 
 - Rename: 
 
-  - we change class name " CliamList " to "User". Because we notice that"claimList" is not a good name, it contains info of users.
+  - We rename some class and function names to make them more appropriate. For exmaple, we change class name " CliamList " to "User". Because we notice that"claimList" is not a good name, it not just a list of claims,it also contain some user informations such as user name and user home location, so we think "User" is a better name.
 
 - Long method:
 
@@ -12,9 +12,9 @@
 
    - In ApproverItenListActivity.java, it extracted a method outside of onClick function, and create a new method called click().
 
-- God Class: At the beginning, we only have one controller. But now we change the controller to several controllers that controller different functions.
+- God Class: At the beginning, we only have one controller "ClaimListController". But then we realized that is a God Class so we seperate it to different controllers which is more meaningful.
 
-- Type Checking: Replace conditional with Polymorphism. At the beginning, we create unmodifiableClaim condition and unmodifiableClaim condition in one class. But now, we Replace conditional with Polymorphism and create more classes that different classes contain different conditions. 
+- Type Checking: Replace conditional with Polymorphism. At the beginning, we use if else condition check to check if a model class(ex: claim,item,destination,receipt) is modifiable. But now, we Replace conditional with Polymorphism. We create Modifiable and UnModifiable subclasses for those model classes.
 
 
 # Not Done
