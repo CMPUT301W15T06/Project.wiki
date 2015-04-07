@@ -34,23 +34,18 @@
 * Precondition: At least one claim is present in the claim list.
 * Postcondition: Claimant saves or cancels new destination and reason.
 * Basic Flow:
-    1. System asks user to input name and choose from “Claimant” or “Approver”.
-    2. User clicks "Change user" .
-    3. System prompts a dialogue asking user to input name.
-    4. User inputs name and click ok. 
-    5. System back to main page. 
-    6. User chooses “Claimant”. 
-    7. System prompts a cliam list of this user. 
-    8. Claimant clicks one claim
-    9. System prompts the detail of this claim
-    10. Claimant clicks option menu
-    11. System prompts a dialogue of options
-    12. Claimant clicks "Detail and Destinations"
-    13. System prompts a destination list
-    14. Claimant clicks "Add destination" button
-    15. System ask claimant to input name of destination and reason
-    16. Claimant input name and reason, and goes back to destination list
-    17. System prompts an updated destination list
+    1. User chooses “Claimant”. 
+    2. System prompts a cliam list of this user. 
+    3. Claimant clicks one claim
+    4. System prompts the detail of this claim
+    5. Claimant clicks option menu
+    6. System prompts a dialogue of options
+    7. Claimant clicks "Detail and Destinations"
+    8. System prompts a destination list
+    9. Claimant clicks "Add destination" button
+    10. System ask claimant to input name of destination and reason
+    11. Claimant input name and reason, and goes back to destination list
+    12. System prompts an updated destination list
 
 * Exception: 
     8. If there is no claim, system return to step 7.
@@ -66,18 +61,13 @@
 * Precondition: At least one claim is present in the claim list.
 * Postcondition： For success, claimant gets expense claim detail.
 * Basic Flow:
-    1. System asks user to input name and choose from “Claimant” or “Approver”.
-    2. User clicks "Change user" .
-    3. System prompts a dialogue asking user to input name.
-    4. User inputs name and click ok. 
-    5. System back to main page. 
-    6. User chooses “Claimant”. 
-    7. System prompts a cliam list of this user. 
-    8. Claimant clicks one claim
-    9. System prompts the detail of this claim
+    1. User chooses “Claimant”. 
+    2. System prompts a cliam list of this user. 
+    3. Claimant clicks one claim
+    4. System prompts the detail of this claim
 * Exception: 
-    8. If there is no claim, system returns to step 7.
-    9. If expense item has incomplete information, leave it as blanket and proceed.
+    1. If there is no claim, system returns to step 7.
+    . If expense item has incomplete information, leave it as blanket and proceed.
 
 # US01.04.01(C)
 
@@ -133,16 +123,11 @@
 * Trigger: Claimant choose to make change to claim list or claim
 * Precondition: User is a claimant
 * Postcondition: For success, user saves information in system
-* Basic Flow:
-    1. System asks user to input name and choose from “Claimant” or “Approver”.
-    2. User clicks "Change user" .
-    3. System prompts a dialogue asking user to input name.
-    4. User inputs name and click ok. 
-    5. System back to main page. 
-    6. User chooses “Claimant”. 
-    7. System prompts a cliam list of this user. 
-    8. Claimant choose to make change.
-    9. System save data.
+* Basic Flow: 
+    1. User chooses “Claimant”. 
+    2. System prompts a cliam list of this user. 
+    3. Claimant choose to make change.
+    4. System save data.
 
 
 # US01.07.01(C)
