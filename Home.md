@@ -63,3 +63,7 @@
 # Advertisement for the app
 
 - [ youtube link ] (https://www.youtube.com/watch?v=O9lms2mkfJ8&feature=youtu.be)
+
+# App demo video
+
+- [youtube link] (http://youtu.be/LOfXtHrkHyk)
