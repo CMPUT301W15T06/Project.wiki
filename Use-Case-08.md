@@ -104,9 +104,9 @@
 * Postcondition:              Comment for the claim is saved or canceled
 * Basic Flow:
 * 1. System promotes a list of expense claims
-* 2. Approver long click one claim which they want to add comment for
+* 2. Approver clicks one claim which they want to add comment for
 * 3. System promotes a dialogue allowing approver to choose which action to execute
-* 4. Approver click “Comment”
+* 4. Approver click “Add Comment”
 * 5. System promotes a dialogue allowing approver to input comment
 * 6. Approver enters comment
 * 7. Last chance for approver to choose to save comment or not
