@@ -59,6 +59,7 @@
 
 # other codes in the app:
 
+- [see license](https://github.com/CMPUT301W15T06/Project/wiki/LICENSE)
 
 UA CMPUT 301 Project Group: CMPUT301W15T06
 
