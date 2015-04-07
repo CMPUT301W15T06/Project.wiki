@@ -148,7 +148,7 @@
 * 2. Approver clicks one expense claim
 * 3. System promotes a list of actions
 * 4. Approver chooses “Approve this claim”
-* 5. System promotes 
+* 5. System promotes an updated submitted claim list 
 
 # US08.09.01:
 
