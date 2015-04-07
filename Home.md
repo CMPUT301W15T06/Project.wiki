@@ -67,3 +67,11 @@
 # App demo video
 
 - [youtube link] (http://youtu.be/LOfXtHrkHyk)
+
+# Refactoring
+
+- Run the JDeodorant tool for suggesting potential refactorings in your design. Consider Implementing the refactorings (as deemed reasonable), and describe some of the refactorings (done and not done) in a separate page in your team wiki. At least 1 reasonable paragraph must be provided on the wiki
+
+# Power Use Estimation
+
+- Try to estimate the power use of your application using the green advisor tool provided in the labs. Describe the output of the tool 1 reasonable paragraph provided on the wiki. The tool database and the the reports it generate should be committed to your git repo.
