@@ -11,7 +11,7 @@
 After select “tags”, click “ok” to confirm or “cancel” to undo “tags”
 * Basic Flow:
     1. System prompts a claim list.
-    2. Claimant clicks a cliam
+    2. Claimant clicks a claim
     3. System prompts detail of the claim
     4. Claimant clicks option menu
     5. System prompts a dialogue with option list
