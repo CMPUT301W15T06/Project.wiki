@@ -6,9 +6,7 @@
 
 - Long method:
 
-  - In ApproverClaimDetailListActivity.java, it extracted a method outside of onItemClick function, and 
-
-create a new method called showLocation().
+  - In ApproverClaimDetailListActivity.java, it extracted a method outside of onItemClick function, and create a new method called showLocation().
 
   - In ApproverClaimListActivity.java, it extracted a method outside of onClick function, and create a some new method that separate each if-else into methods called itemChoice(), approve(), returnClaim(), comment(), addComment().
 
