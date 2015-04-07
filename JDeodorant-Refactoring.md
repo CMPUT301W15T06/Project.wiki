@@ -1,17 +1,20 @@
-# God class:
+# Done:
 
-- 
+- God class:
+
+- Long method
+
+- Type checking
+
+- Feature Envy
 
 
-# Long method
+# Not Done
 
-- 
+- God class:
 
+- Long method
 
-# Type checking
+- Type checking
 
-- 
-
-# Feature Envy
-
-- 
+- Feature Envy
