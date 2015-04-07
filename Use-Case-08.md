@@ -145,17 +145,10 @@
 * Postcondition:              Claim is approved and no further change is allowed
 * Basic Flow:
 * 1. System promotes list view of expense claims
-* 2. Approver long clicks one expense cliam
+* 2. Approver clicks one expense claim
 * 3. System promotes a list of actions
-* 4. Approver chooses “Approve”
-* 5. System promotes space for Approver setting name
-* 6. Approver inputs name
-* 7. Last chance for approver to choose to approve claim or not
-*   7.1. Approver chooses “Ok”
-*     7.1.1. System saves name, changes state to “approved” and returns to list view
-*   7.2. Approver chooses “Cancel”
-*     7.2.1. System returns to list view without saving or changing state
-
+* 4. Approver chooses “Approve this claim”
+* 5. System promotes 
 
 # US08.09.01:
 
