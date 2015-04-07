@@ -70,6 +70,8 @@
 
 # Refactoring
 
+- [JDeodorant Refactoring](https://github.com/CMPUT301W15T06/Project/wiki/JDeodorant-Refactoring)
+
 - Run the JDeodorant tool for suggesting potential refactorings in your design. Consider Implementing the refactorings (as deemed reasonable), and describe some of the refactorings (done and not done) in a separate page in your team wiki. At least 1 reasonable paragraph must be provided on the wiki
 
 # Power Use Estimation
