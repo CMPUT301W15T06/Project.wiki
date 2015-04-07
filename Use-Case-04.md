@@ -148,15 +148,10 @@
 * Precondition:	There must have claim, and the procedure before item list as simple as possible.
 * Postcondition:	On success, user could go into Item list with 3 simple clicks.
 * Basic Flow:
-    1. System asks user to input name and choose from “Claimant” or “Approver”.
-    2. User clicks "Change user" .
-    3. System prompts a dialogue asking user to input name.
-    4. User inputs name and click ok. 
-    5. System back to main page. 
-    6. User chooses “Claimant”. 
-    7. System prompts a claim list of this user. 
-    8. Claimant clicks one claim
-    9. System prompts item list of this claim
+    1. User chooses “Claimant”. 
+    2. System prompts a claim list of this user. 
+    3. Claimant clicks one claim
+    4. System prompts item list of this claim
 
 
 #US04.09.01(C)
