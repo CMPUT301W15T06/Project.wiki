@@ -75,5 +75,3 @@
 # Power Use Estimation
 
 - [Power Use Estimation (GreenAdvisor)](https://github.com/CMPUT301W15T06/Project/wiki/Power-Use-Estimation-(GreenAdvisor))
-
-- Try to estimate the power use of your application using the green advisor tool provided in the labs. Describe the output of the tool 1 reasonable paragraph provided on the wiki. The tool database and the the reports it generate should be committed to your git repo.
