@@ -11,10 +11,7 @@
 * Basic Flow:
     1. System asks user to input name and choose from “Claimant” or “Approver”.
     2. User chooses “Approver”.
-    3. System prompts a submitted claim list
-    4. Approver long clicks a claim
-    5. System prompts a dialogue with options
-    6. Approver clicks "Return this claim"
+    3. System prompts a submitted claim list, for each entry, the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name are shown.
 
 # US08.02.01:
 
