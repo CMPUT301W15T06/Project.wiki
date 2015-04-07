@@ -155,16 +155,15 @@
 [Test Code](https://github.com/CMPUT301W15T06/Project/blob/master/AppTest/src/ca/ualberta/CMPUT301W15T06/test/US08_09_01_Test.java)
 
 * Use case name:            RefuseClaimantChanging
-* Participating actors:     Claimant
-* Goal:                     Refuse claimants' request of changing status
-* Trigger:                  Claiment long clicks claim and chooses 'return' or 'approve' option
-* Precondition:             User is a claimant
+* Participating actors:     Approver
+* Goal:                     Refuse approvers' request of returning or approving his/herselves status
+* Trigger:                  Approver clicks claim and chooses 'return' or 'approve' option
+* Precondition:             Approver returns/approves own claim
 * Postcondition:            Claim is not returned or approved
 * Basic Flow:
     1. System promotes list view of expense claims
-    2. Claimant clicks one expense cliam
+    2. Approver clicks one expense cliam
     3. System promotes a list of actions
-      4.1. Claimant chooses "Approve"
-      4.2. Claimant chooses "Return"
+      4.1. Approver chooses "Approve this claim"
+      4.2. Approver chooses "Return this claim"
     5. System promotes warning to tell claimant request is refused
-    6. System promotes list view without changing anything
