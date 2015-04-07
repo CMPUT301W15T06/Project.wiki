@@ -124,7 +124,7 @@
 * Precondition:               Approver knows which claim to return
 * Postcondition:              The claim is returned and more update is allowed
 * Basic Flow:
-* 1. System promotes expense item list
+* 1. System promotes expense claim list
 * 2. Approver clicks the claim to be returned
 * 3. System promotes a list of actions for approver to choose
 * 4. Approver choose “Return this claim”
